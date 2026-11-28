@@ -1,7 +1,7 @@
 {
   "provider": "nflverse",
   "license": "nflverse code/data licenses vary; NFL data belong to their respective owners and are governed by their terms of use",
-  "collectedAt": "2026-11-27T19:30:31.274997+00:00",
+  "collectedAt": "2026-11-28T18:17:16.025208+00:00",
   "season": 2026,
   "trainingSeasons": [
     2019,
@@ -15,13 +15,13 @@
   ],
   "rows": {
     "games": 2232,
-    "team_weekly": 4254,
-    "pbp": 371426,
-    "player_weekly": 141424,
-    "player_season": 15767,
+    "team_weekly": 4256,
+    "pbp": 371582,
+    "player_weekly": 141496,
+    "player_season": 15768,
     "players": 24872,
     "rosters": 3083,
-    "injuries": 3824
+    "injuries": 3833
   },
   "playerStatsScope": {
     "player_weekly": [
