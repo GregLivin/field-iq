@@ -1,7 +1,7 @@
 {
   "provider": "nflverse",
   "license": "nflverse code/data licenses vary; NFL data belong to their respective owners and are governed by their terms of use",
-  "collectedAt": "2026-11-28T18:17:16.025208+00:00",
+  "collectedAt": "2026-11-29T18:44:25.843280+00:00",
   "season": 2026,
   "trainingSeasons": [
     2019,
@@ -21,7 +21,7 @@
     "player_season": 15768,
     "players": 24872,
     "rosters": 3083,
-    "injuries": 3833
+    "injuries": 3834
   },
   "playerStatsScope": {
     "player_weekly": [
