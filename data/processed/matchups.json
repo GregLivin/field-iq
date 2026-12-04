@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "asOf": "2026-12-03T12:41:24.635710+00:00",
+  "asOf": "2026-12-04T19:12:32.550243+00:00",
   "provider": "nflverse",
   "games": {
     "2026_01_NE_SEA": {
@@ -398,13 +398,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -519,6 +519,25 @@
         ],
         "LA": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
+          {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
             "season": 2026,
@@ -592,25 +611,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ]
@@ -5117,14 +5117,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -5239,6 +5239,25 @@
         ],
         "KC": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
             "season": 2026,
@@ -5313,25 +5332,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ]
       },
@@ -10163,14 +10163,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -10285,6 +10285,25 @@
         ],
         "KC": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
             "season": 2026,
@@ -10359,25 +10378,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ]
       },
@@ -10502,13 +10502,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -10623,6 +10623,25 @@
         ],
         "LA": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
+          {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
             "season": 2026,
@@ -10696,25 +10715,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ]
@@ -12155,14 +12155,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -12203,6 +12203,25 @@
       },
       "recentForm": {
         "KC": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
@@ -12278,25 +12297,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "MIA": [
@@ -15452,13 +15452,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -15499,6 +15499,25 @@
       },
       "recentForm": {
         "LA": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
           {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
@@ -15573,25 +15592,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ],
@@ -18120,13 +18120,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -18167,6 +18167,25 @@
       },
       "recentForm": {
         "LA": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
           {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
@@ -18241,25 +18260,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ],
@@ -20087,14 +20087,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -20135,6 +20135,25 @@
       },
       "recentForm": {
         "KC": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
@@ -20210,25 +20229,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "LV": [
@@ -26280,13 +26280,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -26401,6 +26401,25 @@
         ],
         "LA": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
+          {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
             "season": 2026,
@@ -26474,25 +26493,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ]
@@ -29672,13 +29672,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -29793,6 +29793,25 @@
         ],
         "LA": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
+          {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
             "season": 2026,
@@ -29866,25 +29885,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ]
@@ -30347,14 +30347,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -30469,6 +30469,25 @@
         ],
         "KC": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
             "season": 2026,
@@ -30543,25 +30562,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ]
       },
@@ -35068,13 +35068,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -35115,6 +35115,25 @@
       },
       "recentForm": {
         "LA": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
           {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
@@ -35189,25 +35208,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ],
@@ -35393,14 +35393,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -35441,6 +35441,25 @@
       },
       "recentForm": {
         "KC": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
@@ -35516,25 +35535,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "SEA": [
@@ -39208,13 +39208,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -39329,6 +39329,25 @@
         ],
         "LA": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
+          {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
             "season": 2026,
@@ -39402,25 +39421,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ]
@@ -39497,14 +39497,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -39545,6 +39545,25 @@
       },
       "recentForm": {
         "KC": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
@@ -39620,25 +39639,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "DEN": [
@@ -42818,13 +42818,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -42865,6 +42865,25 @@
       },
       "recentForm": {
         "LA": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
           {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
@@ -42939,25 +42958,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ],
@@ -43517,14 +43517,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -43639,6 +43639,25 @@
         ],
         "KC": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
             "season": 2026,
@@ -43713,25 +43732,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ]
       },
@@ -47863,14 +47863,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -47911,6 +47911,25 @@
       },
       "recentForm": {
         "KC": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
@@ -47986,25 +48005,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "ATL": [
@@ -48890,13 +48890,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -48937,6 +48937,25 @@
       },
       "recentForm": {
         "LA": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
           {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
@@ -49011,25 +49030,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ],
@@ -50953,14 +50953,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -51075,6 +51075,25 @@
         ],
         "KC": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
             "season": 2026,
@@ -51149,25 +51168,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ]
       },
@@ -54938,13 +54938,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -55059,6 +55059,25 @@
         ],
         "LA": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
+          {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
             "season": 2026,
@@ -55132,25 +55151,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ]
@@ -55963,14 +55963,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -56011,6 +56011,25 @@
       },
       "recentForm": {
         "KC": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
@@ -56086,25 +56105,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "BUF": [
@@ -60394,17 +60394,17 @@
         "gameType": "REG",
         "awayTeam": "Kansas City Chiefs",
         "awayAbbreviation": "KC",
-        "awayScore": null,
+        "awayScore": 17,
         "homeTeam": "Los Angeles Rams",
         "homeAbbreviation": "LA",
-        "homeScore": null,
-        "winner": null,
-        "winnerAbbreviation": null,
+        "homeScore": 10,
+        "winner": "Kansas City Chiefs",
+        "winnerAbbreviation": "KC",
         "time": "20:15",
-        "status": "upcoming",
+        "status": "final",
         "stadium": "SoFi Stadium",
         "roof": "dome",
-        "surface": "matrixturf",
+        "surface": "",
         "lastMeeting": {
           "id": "2022_12_LA_KC",
           "date": "2022-11-27",
@@ -60429,14 +60429,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -60454,13 +60454,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -60477,6 +60477,25 @@
       },
       "recentForm": {
         "KC": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
@@ -60552,28 +60571,28 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "LA": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
           {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
@@ -60649,29 +60668,22 @@
             "totalEpa": -0.08,
             "turnovers": 1.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
-            "defensiveSacks": 2.0
           }
         ]
       },
       "headToHead": [
+        {
+          "id": "2026_13_KC_LA",
+          "date": "2026-12-03",
+          "season": 2026,
+          "week": 13,
+          "gameType": "REG",
+          "awayAbbreviation": "KC",
+          "awayScore": 17,
+          "homeAbbreviation": "LA",
+          "homeScore": 10,
+          "winnerAbbreviation": "KC"
+        },
         {
           "id": "2022_12_LA_KC",
           "date": "2022-11-27",
@@ -60685,29 +60697,7 @@
           "winnerAbbreviation": "KC"
         }
       ],
-      "prediction": {
-        "id": "2026_13_KC_LA",
-        "awayTeam": "Kansas City Chiefs",
-        "awayAbbreviation": "KC",
-        "homeTeam": "Los Angeles Rams",
-        "homeAbbreviation": "LA",
-        "kickoff": "2026-12-03 20:15",
-        "predictedWinner": "Los Angeles Rams",
-        "homeWinProbability": 64,
-        "awayWinProbability": 36,
-        "classifierHomeProbability": 66,
-        "scoreModelHomeProbability": 61,
-        "projectedHomeScore": 25.7,
-        "projectedAwayScore": 23.9,
-        "projectedMargin": 3.5,
-        "projectedTotal": 52.2,
-        "confidence": "Medium",
-        "factors": [
-          "Turnover trend",
-          "Quarterback efficiency",
-          "Recent scoring margin"
-        ]
-      }
+      "prediction": null
     },
     "2026_13_CIN_CLE": {
       "game": {
@@ -61069,10 +61059,10 @@
         "awayWinProbability": 78,
         "classifierHomeProbability": 16,
         "scoreModelHomeProbability": 33,
-        "projectedHomeScore": 21.4,
-        "projectedAwayScore": 27.1,
+        "projectedHomeScore": 20.7,
+        "projectedAwayScore": 25.8,
         "projectedMargin": -5.4,
-        "projectedTotal": 47.1,
+        "projectedTotal": 45.9,
         "confidence": "High",
         "factors": [
           "Recent scoring margin",
@@ -62111,12 +62101,12 @@
         "predictedWinner": "Jacksonville Jaguars",
         "homeWinProbability": 49,
         "awayWinProbability": 51,
-        "classifierHomeProbability": 45,
-        "scoreModelHomeProbability": 56,
-        "projectedHomeScore": 22.7,
-        "projectedAwayScore": 20.5,
-        "projectedMargin": 2.0,
-        "projectedTotal": 44.1,
+        "classifierHomeProbability": 44,
+        "scoreModelHomeProbability": 57,
+        "projectedHomeScore": 22.8,
+        "projectedAwayScore": 21.2,
+        "projectedMargin": 2.1,
+        "projectedTotal": 44.3,
         "confidence": "Low",
         "factors": [
           "Recent scoring margin",
@@ -62793,14 +62783,14 @@
         "homeAbbreviation": "NYG",
         "kickoff": "2026-12-06 13:00",
         "predictedWinner": "San Francisco 49ers",
-        "homeWinProbability": 33,
-        "awayWinProbability": 67,
-        "classifierHomeProbability": 39,
-        "scoreModelHomeProbability": 22,
+        "homeWinProbability": 34,
+        "awayWinProbability": 66,
+        "classifierHomeProbability": 40,
+        "scoreModelHomeProbability": 23,
         "projectedHomeScore": 16.5,
         "projectedAwayScore": 25.3,
-        "projectedMargin": -9.5,
-        "projectedTotal": 42.5,
+        "projectedMargin": -9.1,
+        "projectedTotal": 42.2,
         "confidence": "Medium",
         "factors": [
           "Elo team strength",
@@ -63468,11 +63458,11 @@
         "homeWinProbability": 87,
         "awayWinProbability": 13,
         "classifierHomeProbability": 91,
-        "scoreModelHomeProbability": 79,
-        "projectedHomeScore": 27.7,
-        "projectedAwayScore": 16.9,
-        "projectedMargin": 9.9,
-        "projectedTotal": 45.4,
+        "scoreModelHomeProbability": 78,
+        "projectedHomeScore": 27.3,
+        "projectedAwayScore": 17.0,
+        "projectedMargin": 9.6,
+        "projectedTotal": 45.2,
         "confidence": "High",
         "factors": [
           "Elo team strength",
@@ -63816,7 +63806,7 @@
         "homeWinProbability": 50,
         "awayWinProbability": 50,
         "classifierHomeProbability": 57,
-        "scoreModelHomeProbability": 39,
+        "scoreModelHomeProbability": 38,
         "projectedHomeScore": 22.5,
         "projectedAwayScore": 23.0,
         "projectedMargin": -3.6,
@@ -64190,9 +64180,9 @@
         "classifierHomeProbability": 12,
         "scoreModelHomeProbability": 32,
         "projectedHomeScore": 18.6,
-        "projectedAwayScore": 25.1,
-        "projectedMargin": -5.7,
-        "projectedTotal": 42.8,
+        "projectedAwayScore": 25.0,
+        "projectedMargin": -5.6,
+        "projectedTotal": 42.7,
         "confidence": "High",
         "factors": [
           "Recent scoring margin",
@@ -64872,11 +64862,11 @@
         "homeWinProbability": 60,
         "awayWinProbability": 40,
         "classifierHomeProbability": 60,
-        "scoreModelHomeProbability": 59,
-        "projectedHomeScore": 23.5,
-        "projectedAwayScore": 19.7,
-        "projectedMargin": 2.8,
-        "projectedTotal": 43.9,
+        "scoreModelHomeProbability": 60,
+        "projectedHomeScore": 23.4,
+        "projectedAwayScore": 19.5,
+        "projectedMargin": 3.0,
+        "projectedTotal": 43.8,
         "confidence": "Medium",
         "factors": [
           "Quarterback efficiency",
@@ -65205,14 +65195,14 @@
         "homeAbbreviation": "SEA",
         "kickoff": "2026-12-07 20:15",
         "predictedWinner": "Seattle Seahawks",
-        "homeWinProbability": 62,
-        "awayWinProbability": 38,
-        "classifierHomeProbability": 59,
+        "homeWinProbability": 64,
+        "awayWinProbability": 36,
+        "classifierHomeProbability": 63,
         "scoreModelHomeProbability": 67,
-        "projectedHomeScore": 24.6,
-        "projectedAwayScore": 19.3,
-        "projectedMargin": 5.3,
-        "projectedTotal": 43.6,
+        "projectedHomeScore": 24.3,
+        "projectedAwayScore": 19.2,
+        "projectedMargin": 5.5,
+        "projectedTotal": 44.0,
         "confidence": "Medium",
         "factors": [
           "Elo team strength",
@@ -67125,14 +67115,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -67173,6 +67163,25 @@
       },
       "recentForm": {
         "KC": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
@@ -67248,25 +67257,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "CIN": [
@@ -68792,13 +68782,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -68839,6 +68829,25 @@
       },
       "recentForm": {
         "LA": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
           {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
@@ -68913,25 +68922,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ],
@@ -74056,13 +74046,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -74177,6 +74167,25 @@
         ],
         "LA": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
+          {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
             "season": 2026,
@@ -74250,25 +74259,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ]
@@ -75093,14 +75083,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -75215,6 +75205,25 @@
         ],
         "KC": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
             "season": 2026,
@@ -75289,25 +75298,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ]
       },
@@ -76374,13 +76364,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -76421,6 +76411,25 @@
       },
       "recentForm": {
         "LA": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
           {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
@@ -76495,25 +76504,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ],
@@ -79729,14 +79719,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -79851,6 +79841,25 @@
         ],
         "KC": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
             "season": 2026,
@@ -79925,25 +79934,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ]
       },
@@ -81975,14 +81965,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -82023,6 +82013,25 @@
       },
       "recentForm": {
         "KC": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
@@ -82098,25 +82107,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "LAC": [
@@ -82326,13 +82316,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -82373,6 +82363,25 @@
       },
       "recentForm": {
         "LA": [
+          {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
           {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
@@ -82447,25 +82456,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ],
@@ -88421,14 +88411,14 @@
         "KC": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.727,
-            "pointsFor": 281,
-            "pointsAgainst": 176,
-            "pointDifferential": 105
+            "gamesPlayed": 12,
+            "winPct": 0.75,
+            "pointsFor": 298,
+            "pointsAgainst": 186,
+            "pointDifferential": 112
           },
           "previous": {
             "season": 2025,
@@ -88543,6 +88533,25 @@
         ],
         "KC": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "KC",
+            "opponentAbbreviation": "LA",
+            "homeAway": "Away",
+            "teamScore": 17,
+            "opponentScore": 10,
+            "result": "W",
+            "passingYards": 315.0,
+            "rushingYards": 84.0,
+            "totalYards": 399.0,
+            "totalEpa": 3.77,
+            "turnovers": 2.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_12_KC_BUF",
             "date": "2026-11-26",
             "season": 2026,
@@ -88617,25 +88626,6 @@
             "totalEpa": 8.67,
             "turnovers": 2.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_08_KC_DEN",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "KC",
-            "opponentAbbreviation": "DEN",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 28,
-            "result": "L",
-            "passingYards": 321.0,
-            "rushingYards": 90.0,
-            "totalYards": 411.0,
-            "totalEpa": 9.71,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ]
       },
@@ -90172,13 +90162,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "gamesPlayed": 11,
-            "winPct": 0.636,
-            "pointsFor": 274,
-            "pointsAgainst": 200,
-            "pointDifferential": 74
+            "gamesPlayed": 12,
+            "winPct": 0.583,
+            "pointsFor": 284,
+            "pointsAgainst": 217,
+            "pointDifferential": 67
           },
           "previous": {
             "season": 2025,
@@ -90293,6 +90283,25 @@
         ],
         "LA": [
           {
+            "id": "2026_13_KC_LA",
+            "date": "2026-12-03",
+            "season": 2026,
+            "week": 13,
+            "gameType": "REG",
+            "teamAbbreviation": "LA",
+            "opponentAbbreviation": "KC",
+            "homeAway": "Home",
+            "teamScore": 10,
+            "opponentScore": 17,
+            "result": "L",
+            "passingYards": 126.0,
+            "rushingYards": 136.0,
+            "totalYards": 262.0,
+            "totalEpa": -5.17,
+            "turnovers": 0,
+            "defensiveSacks": 0.0
+          },
+          {
             "id": "2026_12_GB_LA",
             "date": "2026-11-25",
             "season": 2026,
@@ -90366,25 +90375,6 @@
             "totalYards": 286.0,
             "totalEpa": -0.08,
             "turnovers": 1.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_07_LA_LV",
-            "date": "2026-10-25",
-            "season": 2026,
-            "week": 7,
-            "gameType": "REG",
-            "teamAbbreviation": "LA",
-            "opponentAbbreviation": "LV",
-            "homeAway": "Away",
-            "teamScore": 35,
-            "opponentScore": 21,
-            "result": "W",
-            "passingYards": 195.0,
-            "rushingYards": 199.0,
-            "totalYards": 394.0,
-            "totalEpa": 11.36,
-            "turnovers": 2.0,
             "defensiveSacks": 2.0
           }
         ]
