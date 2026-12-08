@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T23:52:45.666320+00:00",
+  "generatedAt": "2026-12-08T21:58:29.967169+00:00",
   "trainingGames": 1960,
-  "validationGames": 192,
+  "validationGames": 193,
   "validationMethod": "season-2026",
   "features": [
     "elo_diff",
@@ -37,19 +37,19 @@
   ],
   "models": {
     "logistic": {
-      "accuracy": 0.651,
-      "logLoss": 0.6152,
-      "brierScore": 0.2151
+      "accuracy": 0.6528,
+      "logLoss": 0.6147,
+      "brierScore": 0.2148
     },
     "random_forest": {
-      "accuracy": 0.6146,
+      "accuracy": 0.6166,
       "logLoss": 0.6344,
       "brierScore": 0.223
     },
     "gradient_boosting": {
-      "accuracy": 0.5833,
-      "logLoss": 0.6636,
-      "brierScore": 0.2353
+      "accuracy": 0.5855,
+      "logLoss": 0.6628,
+      "brierScore": 0.235
     }
   },
   "manualData": {
@@ -61,48 +61,48 @@
   "scoreModels": {
     "homeScore": {
       "random_forest": {
-        "mae": 7.368,
-        "rmse": 8.887
+        "mae": 7.393,
+        "rmse": 8.907
       },
       "gradient_boosting": {
-        "mae": 7.429,
-        "rmse": 9.105
+        "mae": 7.448,
+        "rmse": 9.117
       }
     },
     "awayScore": {
       "random_forest": {
-        "mae": 8.213,
-        "rmse": 10.094
+        "mae": 8.221,
+        "rmse": 10.092
       },
       "gradient_boosting": {
-        "mae": 8.44,
-        "rmse": 10.33
+        "mae": 8.446,
+        "rmse": 10.327
       }
     },
     "homeMargin": {
       "random_forest": {
-        "mae": 9.774,
-        "rmse": 12.36
+        "mae": 9.836,
+        "rmse": 12.426
       },
       "gradient_boosting": {
-        "mae": 9.904,
-        "rmse": 12.471
+        "mae": 9.959,
+        "rmse": 12.525
       }
     },
     "gameTotal": {
       "random_forest": {
-        "mae": 11.791,
-        "rmse": 14.627
+        "mae": 11.737,
+        "rmse": 14.589
       },
       "gradient_boosting": {
-        "mae": 11.966,
-        "rmse": 14.955
+        "mae": 11.924,
+        "rmse": 14.918
       }
     }
   },
   "marketCalibration": {
-    "marginResidualSd": 12.309,
-    "totalResidualSd": 14.749,
+    "marginResidualSd": 12.38,
+    "totalResidualSd": 14.713,
     "method": "validation residual normal approximation"
   }
 }
