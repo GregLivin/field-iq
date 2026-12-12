@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "asOf": "2026-12-11T03:35:24.333163+00:00",
+  "asOf": "2026-12-12T03:27:25.024458+00:00",
   "provider": "nflverse",
   "games": {
     "2026_01_NE_SEA": {
@@ -48,13 +48,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -95,6 +95,25 @@
       },
       "recentForm": {
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -170,25 +189,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ],
         "SEA": [
@@ -3717,14 +3717,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -3839,6 +3839,25 @@
         ],
         "MIN": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
             "season": 2026,
@@ -3913,25 +3932,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -7073,14 +7073,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -7121,6 +7121,25 @@
       },
       "recentForm": {
         "MIN": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
@@ -7196,25 +7215,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ],
         "CHI": [
@@ -8076,13 +8076,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -8197,6 +8197,25 @@
         ],
         "NE": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
             "season": 2026,
@@ -8271,25 +8290,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ]
       },
@@ -12808,13 +12808,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -12855,6 +12855,25 @@
       },
       "recentForm": {
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -12930,25 +12949,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ],
         "JAX": [
@@ -14461,14 +14461,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -14509,6 +14509,25 @@
       },
       "recentForm": {
         "MIN": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
@@ -14584,25 +14603,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ],
         "TB": [
@@ -18470,13 +18470,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -18517,6 +18517,25 @@
       },
       "recentForm": {
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -18592,25 +18611,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ],
         "BUF": [
@@ -19483,14 +19483,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -19605,6 +19605,25 @@
         ],
         "MIN": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
             "season": 2026,
@@ -19679,25 +19698,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -23878,13 +23878,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -23999,6 +23999,25 @@
         ],
         "NE": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
             "season": 2026,
@@ -24073,25 +24092,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ]
       },
@@ -24203,14 +24203,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -24251,6 +24251,25 @@
       },
       "recentForm": {
         "MIN": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
@@ -24326,25 +24345,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ],
         "NO": [
@@ -28658,13 +28658,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -28779,6 +28779,25 @@
         ],
         "NE": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
             "season": 2026,
@@ -28853,25 +28872,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ]
       },
@@ -31362,13 +31362,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -31409,6 +31409,25 @@
       },
       "recentForm": {
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -31484,25 +31503,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ],
         "CHI": [
@@ -32725,14 +32725,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -32847,6 +32847,25 @@
         ],
         "MIN": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
             "season": 2026,
@@ -32921,25 +32940,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -38483,14 +38483,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -38531,6 +38531,25 @@
       },
       "recentForm": {
         "MIN": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
@@ -38606,25 +38625,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ],
         "DET": [
@@ -39848,13 +39848,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -39895,6 +39895,25 @@
       },
       "recentForm": {
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -39970,25 +39989,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ],
         "MIA": [
@@ -44544,13 +44544,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -44665,6 +44665,25 @@
         ],
         "NE": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
             "season": 2026,
@@ -44739,25 +44758,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ]
       },
@@ -45509,14 +45509,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -45631,6 +45631,25 @@
         ],
         "MIN": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
             "season": 2026,
@@ -45705,25 +45724,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -46150,13 +46150,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -46197,6 +46197,25 @@
       },
       "recentForm": {
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -46272,25 +46291,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ],
         "DET": [
@@ -48539,14 +48539,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -48587,6 +48587,25 @@
       },
       "recentForm": {
         "MIN": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
@@ -48662,25 +48681,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ],
         "GB": [
@@ -54249,14 +54249,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -54297,6 +54297,25 @@
       },
       "recentForm": {
         "MIN": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
@@ -54372,25 +54391,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ],
         "SF": [
@@ -56675,14 +56675,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -56797,6 +56797,25 @@
         ],
         "MIN": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
             "season": 2026,
@@ -56871,25 +56890,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -58692,13 +58692,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -58739,6 +58739,25 @@
       },
       "recentForm": {
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -58814,25 +58833,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ],
         "LAC": [
@@ -63786,13 +63786,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -63907,6 +63907,25 @@
         ],
         "NE": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
             "season": 2026,
@@ -63981,25 +64000,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ]
       },
@@ -64135,14 +64135,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -64257,6 +64257,25 @@
         ],
         "MIN": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
             "season": 2026,
@@ -64331,25 +64350,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -65066,17 +65066,17 @@
         "gameType": "REG",
         "awayTeam": "Minnesota Vikings",
         "awayAbbreviation": "MIN",
-        "awayScore": null,
+        "awayScore": 10,
         "homeTeam": "New England Patriots",
         "homeAbbreviation": "NE",
-        "homeScore": null,
-        "winner": null,
-        "winnerAbbreviation": null,
+        "homeScore": 9,
+        "winner": "Minnesota Vikings",
+        "winnerAbbreviation": "MIN",
         "time": "20:15",
-        "status": "upcoming",
+        "status": "final",
         "stadium": "Gillette Stadium",
         "roof": "outdoors",
-        "surface": "fieldturf",
+        "surface": "",
         "lastMeeting": {
           "id": "2022_12_NE_MIN",
           "date": "2022-11-24",
@@ -65101,14 +65101,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -65126,13 +65126,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -65149,6 +65149,25 @@
       },
       "recentForm": {
         "MIN": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
@@ -65224,28 +65243,28 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ],
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -65321,29 +65340,22 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ]
       },
       "headToHead": [
+        {
+          "id": "2026_14_MIN_NE",
+          "date": "2026-12-10",
+          "season": 2026,
+          "week": 14,
+          "gameType": "REG",
+          "awayAbbreviation": "MIN",
+          "awayScore": 10,
+          "homeAbbreviation": "NE",
+          "homeScore": 9,
+          "winnerAbbreviation": "MIN"
+        },
         {
           "id": "2022_12_NE_MIN",
           "date": "2022-11-24",
@@ -65357,29 +65369,7 @@
           "winnerAbbreviation": "MIN"
         }
       ],
-      "prediction": {
-        "id": "2026_14_MIN_NE",
-        "awayTeam": "Minnesota Vikings",
-        "awayAbbreviation": "MIN",
-        "homeTeam": "New England Patriots",
-        "homeAbbreviation": "NE",
-        "kickoff": "2026-12-10 20:15",
-        "predictedWinner": "Minnesota Vikings",
-        "homeWinProbability": 46,
-        "awayWinProbability": 54,
-        "classifierHomeProbability": 42,
-        "scoreModelHomeProbability": 55,
-        "projectedHomeScore": 22.7,
-        "projectedAwayScore": 21.7,
-        "projectedMargin": 1.6,
-        "projectedTotal": 46.7,
-        "confidence": "Low",
-        "factors": [
-          "Quarterback efficiency",
-          "Elo team strength",
-          "EPA per play"
-        ]
-      }
+      "prediction": null
     },
     "2026_14_ATL_CLE": {
       "game": {
@@ -65694,7 +65684,7 @@
         "classifierHomeProbability": 79,
         "scoreModelHomeProbability": 81,
         "projectedHomeScore": 25.4,
-        "projectedAwayScore": 15.1,
+        "projectedAwayScore": 15.0,
         "projectedMargin": 10.7,
         "projectedTotal": 41.3,
         "confidence": "High",
@@ -66391,7 +66381,7 @@
         "scoreModelHomeProbability": 63,
         "projectedHomeScore": 22.4,
         "projectedAwayScore": 20.4,
-        "projectedMargin": 4.2,
+        "projectedMargin": 4.0,
         "projectedTotal": 44.1,
         "confidence": "Low",
         "factors": [
@@ -67040,7 +67030,7 @@
         "projectedHomeScore": 28.7,
         "projectedAwayScore": 18.6,
         "projectedMargin": 8.5,
-        "projectedTotal": 45.0,
+        "projectedTotal": 45.1,
         "confidence": "Medium",
         "factors": [
           "Elo team strength",
@@ -68106,7 +68096,7 @@
         "classifierHomeProbability": 52,
         "scoreModelHomeProbability": 57,
         "projectedHomeScore": 21.6,
-        "projectedAwayScore": 21.5,
+        "projectedAwayScore": 21.4,
         "projectedMargin": 2.3,
         "projectedTotal": 45.8,
         "confidence": "Low",
@@ -69183,12 +69173,12 @@
         "predictedWinner": "Los Angeles Rams",
         "homeWinProbability": 49,
         "awayWinProbability": 51,
-        "classifierHomeProbability": 45,
+        "classifierHomeProbability": 44,
         "scoreModelHomeProbability": 57,
         "projectedHomeScore": 23.5,
-        "projectedAwayScore": 20.4,
-        "projectedMargin": 2.2,
-        "projectedTotal": 45.3,
+        "projectedAwayScore": 20.5,
+        "projectedMargin": 2.3,
+        "projectedTotal": 45.5,
         "confidence": "Low",
         "factors": [
           "Quarterback efficiency",
@@ -69546,9 +69536,9 @@
         "classifierHomeProbability": 38,
         "scoreModelHomeProbability": 74,
         "projectedHomeScore": 25.1,
-        "projectedAwayScore": 18.1,
+        "projectedAwayScore": 18.4,
         "projectedMargin": 7.9,
-        "projectedTotal": 44.3,
+        "projectedTotal": 44.8,
         "confidence": "Low",
         "factors": [
           "Elo team strength",
@@ -69871,7 +69861,7 @@
         "scoreModelHomeProbability": 32,
         "projectedHomeScore": 19.5,
         "projectedAwayScore": 25.8,
-        "projectedMargin": -5.8,
+        "projectedMargin": -5.7,
         "projectedTotal": 44.5,
         "confidence": "Medium",
         "factors": [
@@ -70201,14 +70191,14 @@
         "homeAbbreviation": "JAX",
         "kickoff": "2026-12-14 20:15",
         "predictedWinner": "Jacksonville Jaguars",
-        "homeWinProbability": 57,
-        "awayWinProbability": 43,
+        "homeWinProbability": 58,
+        "awayWinProbability": 42,
         "classifierHomeProbability": 60,
-        "scoreModelHomeProbability": 52,
-        "projectedHomeScore": 21.0,
+        "scoreModelHomeProbability": 53,
+        "projectedHomeScore": 21.2,
         "projectedAwayScore": 20.2,
-        "projectedMargin": 0.7,
-        "projectedTotal": 40.1,
+        "projectedMargin": 0.8,
+        "projectedTotal": 40.2,
         "confidence": "Medium",
         "factors": [
           "Turnover trend",
@@ -74909,14 +74899,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -75031,6 +75021,25 @@
         ],
         "MIN": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
             "season": 2026,
@@ -75105,25 +75114,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -75236,13 +75226,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -75283,6 +75273,25 @@
       },
       "recentForm": {
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -75358,25 +75367,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ],
         "KC": [
@@ -78532,13 +78522,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -78579,6 +78569,25 @@
       },
       "recentForm": {
         "NE": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
@@ -78654,25 +78663,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ],
         "NYJ": [
@@ -79255,14 +79245,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -79377,6 +79367,25 @@
         ],
         "MIN": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
             "season": 2026,
@@ -79451,25 +79460,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -81538,13 +81528,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -81659,6 +81649,25 @@
         ],
         "NE": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
             "season": 2026,
@@ -81733,25 +81742,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ]
       },
@@ -82841,14 +82831,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -82889,6 +82879,25 @@
       },
       "recentForm": {
         "MIN": [
+          {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
@@ -82964,25 +82973,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ],
         "NYJ": [
@@ -86487,14 +86477,14 @@
         "MIN": {
           "current": {
             "season": 2026,
-            "wins": 9,
+            "wins": 10,
             "losses": 3,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.75,
-            "pointsFor": 244,
-            "pointsAgainst": 192,
-            "pointDifferential": 52
+            "gamesPlayed": 13,
+            "winPct": 0.769,
+            "pointsFor": 254,
+            "pointsAgainst": 201,
+            "pointDifferential": 53
           },
           "previous": {
             "season": 2025,
@@ -86609,6 +86599,25 @@
         ],
         "MIN": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "MIN",
+            "opponentAbbreviation": "NE",
+            "homeAway": "Away",
+            "teamScore": 10,
+            "opponentScore": 9,
+            "result": "W",
+            "passingYards": 266.0,
+            "rushingYards": 71.0,
+            "totalYards": 337.0,
+            "totalEpa": -10.87,
+            "turnovers": 3.0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_13_CAR_MIN",
             "date": "2026-12-06",
             "season": 2026,
@@ -86683,25 +86692,6 @@
             "totalEpa": 4.11,
             "turnovers": 1.0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_09_BUF_MIN",
-            "date": "2026-11-09",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "MIN",
-            "opponentAbbreviation": "BUF",
-            "homeAway": "Home",
-            "teamScore": 6,
-            "opponentScore": 23,
-            "result": "L",
-            "passingYards": 139.0,
-            "rushingYards": 51.0,
-            "totalYards": 190.0,
-            "totalEpa": -23.86,
-            "turnovers": 3.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -88938,13 +88928,13 @@
           "current": {
             "season": 2026,
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "gamesPlayed": 12,
-            "winPct": 0.583,
-            "pointsFor": 282,
-            "pointsAgainst": 276,
-            "pointDifferential": 6
+            "gamesPlayed": 13,
+            "winPct": 0.538,
+            "pointsFor": 291,
+            "pointsAgainst": 286,
+            "pointDifferential": 5
           },
           "previous": {
             "season": 2025,
@@ -89059,6 +89049,25 @@
         ],
         "NE": [
           {
+            "id": "2026_14_MIN_NE",
+            "date": "2026-12-10",
+            "season": 2026,
+            "week": 14,
+            "gameType": "REG",
+            "teamAbbreviation": "NE",
+            "opponentAbbreviation": "MIN",
+            "homeAway": "Home",
+            "teamScore": 9,
+            "opponentScore": 10,
+            "result": "L",
+            "passingYards": 163.0,
+            "rushingYards": 54.0,
+            "totalYards": 217.0,
+            "totalEpa": -15.49,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_13_BUF_NE",
             "date": "2026-12-06",
             "season": 2026,
@@ -89133,25 +89142,6 @@
             "totalEpa": -1.15,
             "turnovers": 4.0,
             "defensiveSacks": 3.0
-          },
-          {
-            "id": "2026_08_NE_MIA",
-            "date": "2026-11-01",
-            "season": 2026,
-            "week": 8,
-            "gameType": "REG",
-            "teamAbbreviation": "NE",
-            "opponentAbbreviation": "MIA",
-            "homeAway": "Away",
-            "teamScore": 24,
-            "opponentScore": 19,
-            "result": "W",
-            "passingYards": 199.0,
-            "rushingYards": 131.0,
-            "totalYards": 330.0,
-            "totalEpa": 8.03,
-            "turnovers": 1.0,
-            "defensiveSacks": 5.0
           }
         ]
       },
