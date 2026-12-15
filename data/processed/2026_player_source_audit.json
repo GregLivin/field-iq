@@ -6,13 +6,13 @@
   "files": {
     "player_weekly": {
       "path": "data/raw/player_weekly.parquet",
-      "rows": 144092,
-      "seasonRows": 14280
+      "rows": 144231,
+      "seasonRows": 14419
     },
     "player_season": {
       "path": "data/raw/player_season.parquet",
-      "rows": 15839,
-      "seasonRows": 1917
+      "rows": 15841,
+      "seasonRows": 1919
     },
     "players": {
       "path": "data/raw/players.parquet",

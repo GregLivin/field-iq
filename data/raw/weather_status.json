@@ -1,6 +1,6 @@
 {
   "provider": "NOAA/National Weather Service",
-  "collectedAt": "2026-12-14T01:58:42.778959+00:00",
+  "collectedAt": "2026-12-15T07:43:57.107654+00:00",
   "stadiumsCollected": 22,
   "forecastRows": 3588,
   "errors": []
