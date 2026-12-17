@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "asOf": "2026-12-16T19:57:44.079953+00:00",
+  "asOf": "2026-12-17T16:40:43.824822+00:00",
   "provider": "nflverse",
   "weeks": [
     1,
@@ -2350,7 +2350,7 @@
       "status": "final",
       "stadium": "Tottenham Hotspur Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_09_JAX_PHI",
         "date": "2024-11-03",
@@ -2385,7 +2385,7 @@
       "status": "final",
       "stadium": "Lambeau Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_16_GB_CHI",
         "date": "2025-12-20",
@@ -2420,7 +2420,7 @@
       "status": "final",
       "stadium": "Hard Rock Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_16_CIN_MIA",
         "date": "2025-12-21",
@@ -2455,7 +2455,7 @@
       "status": "final",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_10_CLE_NYJ",
         "date": "2025-11-09",
@@ -2490,7 +2490,7 @@
       "status": "final",
       "stadium": "Nissan Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_11_HOU_TEN",
         "date": "2025-11-16",
@@ -2525,7 +2525,7 @@
       "status": "final",
       "stadium": "Acrisure Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_09_IND_PIT",
         "date": "2025-11-02",
@@ -2560,7 +2560,7 @@
       "status": "final",
       "stadium": "Gillette Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_01_LV_NE",
         "date": "2025-09-07",
@@ -2595,7 +2595,7 @@
       "status": "final",
       "stadium": "Caesars Superdome",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_10_NO_MIN",
         "date": "2023-11-12",
@@ -2630,7 +2630,7 @@
       "status": "final",
       "stadium": "Northwest Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_15_WAS_NYG",
         "date": "2025-12-14",
@@ -2665,7 +2665,7 @@
       "status": "final",
       "stadium": "SoFi Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_18_LAC_DEN",
         "date": "2026-01-04",
@@ -2700,7 +2700,7 @@
       "status": "final",
       "stadium": "State Farm Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_03_DET_ARI",
         "date": "2024-09-22",
@@ -2735,7 +2735,7 @@
       "status": "final",
       "stadium": "Lumen Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_18_SEA_SF",
         "date": "2026-01-03",
@@ -2770,7 +2770,7 @@
       "status": "final",
       "stadium": "Mercedes-Benz Stadium",
       "roof": "open",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_16_ATL_BAL",
         "date": "2022-12-24",
@@ -2805,7 +2805,7 @@
       "status": "final",
       "stadium": "SoFi Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_14_BUF_LA",
         "date": "2024-12-08",
@@ -2840,7 +2840,7 @@
       "status": "final",
       "stadium": "Empower Field at Mile High",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_01_DEN_SEA",
         "date": "2024-09-08",
@@ -2875,7 +2875,7 @@
       "status": "final",
       "stadium": "Wembley Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_10_JAX_HOU",
         "date": "2025-11-09",
@@ -2910,7 +2910,7 @@
       "status": "final",
       "stadium": "Huntington Bank Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_11_BAL_CLE",
         "date": "2025-11-16",
@@ -2945,7 +2945,7 @@
       "status": "final",
       "stadium": "Lincoln Financial Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_14_CAR_PHI",
         "date": "2024-12-08",
@@ -2980,7 +2980,7 @@
       "status": "final",
       "stadium": "Mercedes-Benz Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_17_ATL_CHI",
         "date": "2023-12-31",
@@ -3015,7 +3015,7 @@
       "status": "final",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_05_NYG_NO",
         "date": "2025-10-05",
@@ -3050,7 +3050,7 @@
       "status": "final",
       "stadium": "Gillette Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_17_NE_NYJ",
         "date": "2025-12-28",
@@ -3085,7 +3085,7 @@
       "status": "final",
       "stadium": "Raymond James Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_06_TB_PIT",
         "date": "2022-10-16",
@@ -3120,7 +3120,7 @@
       "status": "final",
       "stadium": "Lucas Oil Stadium",
       "roof": "open",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_08_TEN_IND",
         "date": "2025-10-26",
@@ -3155,7 +3155,7 @@
       "status": "final",
       "stadium": "SoFi Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_18_ARI_LA",
         "date": "2026-01-04",
@@ -3190,7 +3190,7 @@
       "status": "final",
       "stadium": "Allegiant Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_02_LV_BUF",
         "date": "2023-09-17",
@@ -3225,7 +3225,7 @@
       "status": "final",
       "stadium": "GEHA Field at Arrowhead Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_15_LAC_KC",
         "date": "2025-12-14",
@@ -3260,7 +3260,7 @@
       "status": "final",
       "stadium": "Lambeau Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_04_GB_DAL",
         "date": "2025-09-28",
@@ -3295,7 +3295,7 @@
       "status": "final",
       "stadium": "Levi's Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_17_SF_WAS",
         "date": "2023-12-31",
@@ -3330,7 +3330,7 @@
       "status": "final",
       "stadium": "Soldier Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_10_NE_CHI",
         "date": "2024-11-10",
@@ -3365,7 +3365,7 @@
       "status": "final",
       "stadium": "Stade de France",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_10_NO_PIT",
         "date": "2022-11-13",
@@ -3400,7 +3400,7 @@
       "status": "final",
       "stadium": "M&T Bank Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_15_BAL_CIN",
         "date": "2025-12-14",
@@ -3435,7 +3435,7 @@
       "status": "final",
       "stadium": "Nissan Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_14_TEN_CLE",
         "date": "2025-12-07",
@@ -3470,7 +3470,7 @@
       "status": "final",
       "stadium": "U.S. Bank Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_09_IND_MIN",
         "date": "2024-11-03",
@@ -3505,7 +3505,7 @@
       "status": "final",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_14_MIA_NYJ",
         "date": "2025-12-07",
@@ -3540,7 +3540,7 @@
       "status": "final",
       "stadium": "Reliant Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_10_HOU_NYG",
         "date": "2022-11-13",
@@ -3575,7 +3575,7 @@
       "status": "final",
       "stadium": "Mercedes-Benz Stadium",
       "roof": "open",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_07_ATL_SF",
         "date": "2025-10-19",
@@ -3610,7 +3610,7 @@
       "status": "final",
       "stadium": "Bank of America Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_18_CAR_TB",
         "date": "2026-01-03",
@@ -3645,7 +3645,7 @@
       "status": "final",
       "stadium": "State Farm Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_15_ARI_DEN",
         "date": "2022-12-18",
@@ -3680,7 +3680,7 @@
       "status": "final",
       "stadium": "Ford Field",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_13_GB_DET",
         "date": "2025-11-27",
@@ -3715,7 +3715,7 @@
       "status": "final",
       "stadium": "Allegiant Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_07_LV_LA",
         "date": "2024-10-20",
@@ -3750,7 +3750,7 @@
       "status": "final",
       "stadium": "Lumen Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_16_SEA_KC",
         "date": "2022-12-24",
@@ -3785,7 +3785,7 @@
       "status": "final",
       "stadium": "Lincoln Financial Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_12_PHI_DAL",
         "date": "2025-11-23",
@@ -3820,7 +3820,7 @@
       "status": "final",
       "stadium": "Lambeau Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_09_CAR_GB",
         "date": "2025-11-02",
@@ -3855,7 +3855,7 @@
       "status": "final",
       "stadium": "AT&T Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_09_ARI_DAL",
         "date": "2025-11-03",
@@ -3890,7 +3890,7 @@
       "status": "final",
       "stadium": "Raymond James Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_15_ATL_TB",
         "date": "2025-12-11",
@@ -3925,7 +3925,7 @@
       "status": "final",
       "stadium": "Highmark Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_01_BAL_BUF",
         "date": "2025-09-07",
@@ -3960,7 +3960,7 @@
       "status": "final",
       "stadium": "Acrisure Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_04_PIT_CLE",
         "date": "2026-10-01",
@@ -3995,7 +3995,7 @@
       "status": "final",
       "stadium": "EverBank Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_17_JAX_IND",
         "date": "2025-12-28",
@@ -4030,7 +4030,7 @@
       "status": "final",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_10_NYJ_LV",
         "date": "2023-11-12",
@@ -4065,7 +4065,7 @@
       "status": "final",
       "stadium": "Ford Field",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_17_DET_MIN",
         "date": "2025-12-25",
@@ -4100,7 +4100,7 @@
       "status": "final",
       "stadium": "Paycor Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_15_CIN_TEN",
         "date": "2024-12-15",
@@ -4135,7 +4135,7 @@
       "status": "final",
       "stadium": "SoFi Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_17_LA_LAC",
         "date": "2023-01-01",
@@ -4170,7 +4170,7 @@
       "status": "final",
       "stadium": "Empower Field at Mile High",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_01_DEN_KC",
         "date": "2026-09-14",
@@ -4205,7 +4205,7 @@
       "status": "final",
       "stadium": "Hard Rock Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_18_MIA_NE",
         "date": "2026-01-04",
@@ -4240,7 +4240,7 @@
       "status": "final",
       "stadium": "Northwest Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_01_WAS_PHI",
         "date": "2026-09-13",
@@ -4275,7 +4275,7 @@
       "status": "final",
       "stadium": "Lumen Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_17_SEA_CHI",
         "date": "2024-12-26",
@@ -4310,7 +4310,7 @@
       "status": "final",
       "stadium": "M&T Bank Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_15_BAL_JAX",
         "date": "2023-12-17",
@@ -4345,7 +4345,7 @@
       "status": "final",
       "stadium": "Bernabeu",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_07_ATL_CIN",
         "date": "2022-10-23",
@@ -4380,7 +4380,7 @@
       "status": "final",
       "stadium": "Caesars Superdome",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_11_CLE_NO",
         "date": "2024-11-17",
@@ -4415,7 +4415,7 @@
       "status": "final",
       "stadium": "Lucas Oil Stadium",
       "roof": "open",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_13_IND_DAL",
         "date": "2022-12-04",
@@ -4450,7 +4450,7 @@
       "status": "final",
       "stadium": "Bank of America Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_08_CAR_DEN",
         "date": "2024-10-27",
@@ -4485,7 +4485,7 @@
       "status": "final",
       "stadium": "Hard Rock Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_08_MIA_DET",
         "date": "2022-10-30",
@@ -4520,7 +4520,7 @@
       "status": "final",
       "stadium": "Northwest Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_15_WAS_LA",
         "date": "2023-12-17",
@@ -4555,7 +4555,7 @@
       "status": "final",
       "stadium": "Lincoln Financial Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_08_NYG_PHI",
         "date": "2025-10-26",
@@ -4590,7 +4590,7 @@
       "status": "final",
       "stadium": "GEHA Field at Arrowhead Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_04_KC_NYJ",
         "date": "2023-10-01",
@@ -4625,7 +4625,7 @@
       "status": "final",
       "stadium": "SoFi Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_17_HOU_LAC",
         "date": "2025-12-27",
@@ -4660,7 +4660,7 @@
       "status": "final",
       "stadium": "Lumen Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_02_SEA_ARI",
         "date": "2026-09-20",
@@ -4695,7 +4695,7 @@
       "status": "final",
       "stadium": "Gillette Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_04_NE_GB",
         "date": "2022-10-02",
@@ -4730,7 +4730,7 @@
       "status": "final",
       "stadium": "Levi's Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_17_SF_LV",
         "date": "2023-01-01",
@@ -4765,7 +4765,7 @@
       "status": "final",
       "stadium": "Soldier Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_02_CHI_TB",
         "date": "2023-09-17",
@@ -4800,7 +4800,7 @@
       "status": "final",
       "stadium": "U.S. Bank Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_10_MIN_BUF",
         "date": "2022-11-13",
@@ -4835,7 +4835,7 @@
       "status": "final",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_05_NYG_WAS",
         "date": "2026-10-11",
@@ -4870,7 +4870,7 @@
       "status": "final",
       "stadium": "FC Bayern Munich Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_05_DET_NE",
         "date": "2022-10-09",
@@ -4905,7 +4905,7 @@
       "status": "final",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_18_NYJ_BUF",
         "date": "2026-01-04",
@@ -4940,7 +4940,7 @@
       "status": "final",
       "stadium": "Caesars Superdome",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_15_CAR_NO",
         "date": "2025-12-14",
@@ -4975,7 +4975,7 @@
       "status": "final",
       "stadium": "Huntington Bank Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_16_CLE_HOU",
         "date": "2023-12-24",
@@ -5010,7 +5010,7 @@
       "status": "final",
       "stadium": "Nissan Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_18_TEN_JAX",
         "date": "2026-01-04",
@@ -5045,7 +5045,7 @@
       "status": "final",
       "stadium": "Mercedes-Benz Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_03_KC_ATL",
         "date": "2024-09-22",
@@ -5080,7 +5080,7 @@
       "status": "final",
       "stadium": "Lucas Oil Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_01_MIA_IND",
         "date": "2025-09-07",
@@ -5115,7 +5115,7 @@
       "status": "final",
       "stadium": "Lambeau Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_01_GB_MIN",
         "date": "2026-09-13",
@@ -5150,7 +5150,7 @@
       "status": "final",
       "stadium": "State Farm Stadium",
       "roof": "open",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_06_ARI_LA",
         "date": "2026-10-18",
@@ -5185,7 +5185,7 @@
       "status": "final",
       "stadium": "Allegiant Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_12_LV_SEA",
         "date": "2022-11-27",
@@ -5220,7 +5220,7 @@
       "status": "final",
       "stadium": "AT&T Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_08_DAL_SF",
         "date": "2024-10-27",
@@ -5255,7 +5255,7 @@
       "status": "final",
       "stadium": "Paycor Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_03_CIN_PIT",
         "date": "2026-09-27",
@@ -5290,7 +5290,7 @@
       "status": "final",
       "stadium": "M&T Bank Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_12_BAL_LAC",
         "date": "2024-11-25",
@@ -5325,7 +5325,7 @@
       "status": "final",
       "stadium": "Reliant Stadium",
       "roof": "open",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_03_HOU_IND",
         "date": "2026-09-27",
@@ -5360,7 +5360,7 @@
       "status": "final",
       "stadium": "GEHA Field at Arrowhead Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_01_KC_ARI",
         "date": "2022-09-11",
@@ -5395,7 +5395,7 @@
       "status": "final",
       "stadium": "Bank of America Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_11_CAR_BAL",
         "date": "2022-11-20",
@@ -5430,7 +5430,7 @@
       "status": "final",
       "stadium": "Highmark Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_10_BUF_MIA",
         "date": "2025-11-09",
@@ -5465,7 +5465,7 @@
       "status": "final",
       "stadium": "Soldier Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_07_NO_CHI",
         "date": "2025-10-19",
@@ -5500,7 +5500,7 @@
       "status": "final",
       "stadium": "Lincoln Financial Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_15_PIT_PHI",
         "date": "2024-12-15",
@@ -5535,7 +5535,7 @@
       "status": "final",
       "stadium": "Ford Field",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_07_TB_DET",
         "date": "2025-10-20",
@@ -5570,7 +5570,7 @@
       "status": "final",
       "stadium": "AT&T Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_17_DAL_TEN",
         "date": "2022-12-29",
@@ -5605,7 +5605,7 @@
       "status": "final",
       "stadium": "SoFi Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_09_LAC_NYJ",
         "date": "2023-11-06",
@@ -5640,7 +5640,7 @@
       "status": "final",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_07_NYG_JAX",
         "date": "2022-10-23",
@@ -5675,7 +5675,7 @@
       "status": "final",
       "stadium": "Empower Field at Mile High",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_14_DEN_LV",
         "date": "2025-12-07",
@@ -5710,7 +5710,7 @@
       "status": "final",
       "stadium": "Estadio Banorte",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_02_SF_MIN",
         "date": "2024-09-15",
@@ -5745,7 +5745,7 @@
       "status": "final",
       "stadium": "Northwest Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_03_WAS_CIN",
         "date": "2024-09-23",
@@ -5780,7 +5780,7 @@
       "status": "final",
       "stadium": "SoFi Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_05_GB_LA",
         "date": "2024-10-06",
@@ -5815,7 +5815,7 @@
       "status": "final",
       "stadium": "Ford Field",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_18_DET_CHI",
         "date": "2026-01-04",
@@ -5850,7 +5850,7 @@
       "status": "final",
       "stadium": "AT&T Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_07_DAL_PHI",
         "date": "2026-10-26",
@@ -5885,7 +5885,7 @@
       "status": "final",
       "stadium": "Highmark Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_09_KC_BUF",
         "date": "2025-11-02",
@@ -5920,7 +5920,7 @@
       "status": "final",
       "stadium": "Acrisure Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_02_PIT_DEN",
         "date": "2024-09-15",
@@ -5955,7 +5955,7 @@
       "status": "final",
       "stadium": "U.S. Bank Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_02_ATL_MIN",
         "date": "2025-09-14",
@@ -5990,7 +5990,7 @@
       "status": "final",
       "stadium": "Reliant Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_05_HOU_BAL",
         "date": "2025-10-05",
@@ -6025,7 +6025,7 @@
       "status": "final",
       "stadium": "Paycor Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_06_CIN_NO",
         "date": "2022-10-16",
@@ -6060,7 +6060,7 @@
       "status": "final",
       "stadium": "Lucas Oil Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_17_IND_NYG",
         "date": "2024-12-29",
@@ -6095,7 +6095,7 @@
       "status": "final",
       "stadium": "Hard Rock Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_07_MIA_NYJ",
         "date": "2026-10-25",
@@ -6130,7 +6130,7 @@
       "status": "final",
       "stadium": "EverBank Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_10_JAX_TEN",
         "date": "2026-11-15",
@@ -6165,7 +6165,7 @@
       "status": "final",
       "stadium": "SoFi Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_17_LAC_NE",
         "date": "2024-12-28",
@@ -6200,7 +6200,7 @@
       "status": "final",
       "stadium": "Levi's Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_05_SF_SEA",
         "date": "2026-10-11",
@@ -6235,7 +6235,7 @@
       "status": "final",
       "stadium": "State Farm Stadium",
       "roof": "open",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_04_WAS_ARI",
         "date": "2024-09-29",
@@ -6270,7 +6270,7 @@
       "status": "final",
       "stadium": "Huntington Bank Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_12_CLE_LV",
         "date": "2025-11-23",
@@ -6305,7 +6305,7 @@
       "status": "final",
       "stadium": "Raymond James Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_07_TB_CAR",
         "date": "2026-10-25",
@@ -6340,7 +6340,7 @@
       "status": "final",
       "stadium": "SoFi Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_12_LA_KC",
         "date": "2022-11-27",
@@ -6375,7 +6375,7 @@
       "status": "final",
       "stadium": "Huntington Bank Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_18_CLE_CIN",
         "date": "2026-01-04",
@@ -6410,7 +6410,7 @@
       "status": "final",
       "stadium": "Mercedes-Benz Stadium",
       "roof": "closed",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_03_ATL_DET",
         "date": "2023-09-24",
@@ -6445,7 +6445,7 @@
       "status": "final",
       "stadium": "Caesars Superdome",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_16_NO_GB",
         "date": "2024-12-23",
@@ -6480,7 +6480,7 @@
       "status": "final",
       "stadium": "Soldier Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_06_JAX_CHI",
         "date": "2024-10-13",
@@ -6515,7 +6515,7 @@
       "status": "final",
       "stadium": "Raymond James Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_15_TB_LAC",
         "date": "2024-12-15",
@@ -6550,7 +6550,7 @@
       "status": "final",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_09_SF_NYG",
         "date": "2025-11-02",
@@ -6585,7 +6585,7 @@
       "status": "final",
       "stadium": "Nissan Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_13_TEN_WAS",
         "date": "2024-12-01",
@@ -6620,7 +6620,7 @@
       "status": "final",
       "stadium": "Empower Field at Mile High",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_03_DEN_MIA",
         "date": "2023-09-24",
@@ -6655,7 +6655,7 @@
       "status": "final",
       "stadium": "State Farm Stadium",
       "roof": "open",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_17_ARI_PHI",
         "date": "2023-12-31",
@@ -6690,7 +6690,7 @@
       "status": "final",
       "stadium": "Gillette Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_04_NE_BUF",
         "date": "2026-10-04",
@@ -6725,7 +6725,7 @@
       "status": "final",
       "stadium": "U.S. Bank Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_04_MIN_CAR",
         "date": "2023-10-01",
@@ -6760,7 +6760,7 @@
       "status": "final",
       "stadium": "Acrisure Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_04_PIT_HOU",
         "date": "2023-10-01",
@@ -6795,7 +6795,7 @@
       "status": "final",
       "stadium": "Lumen Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_13_SEA_DAL",
         "date": "2023-11-30",
@@ -6830,7 +6830,7 @@
       "status": "final",
       "stadium": "Gillette Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_12_NE_MIN",
         "date": "2022-11-24",
@@ -6865,7 +6865,7 @@
       "status": "final",
       "stadium": "Huntington Bank Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_04_CLE_ATL",
         "date": "2022-10-02",
@@ -6900,7 +6900,7 @@
       "status": "final",
       "stadium": "Hard Rock Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_09_MIA_CHI",
         "date": "2022-11-06",
@@ -6935,7 +6935,7 @@
       "status": "final",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2025_06_DEN_NYJ",
         "date": "2025-10-12",
@@ -6970,7 +6970,7 @@
       "status": "final",
       "stadium": "Northwest Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_11_WAS_HOU",
         "date": "2022-11-20",
@@ -7005,7 +7005,7 @@
       "status": "final",
       "stadium": "Lincoln Financial Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_11_PHI_IND",
         "date": "2022-11-20",
@@ -7040,7 +7040,7 @@
       "status": "final",
       "stadium": "Paycor Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_02_CIN_KC",
         "date": "2024-09-15",
@@ -7075,7 +7075,7 @@
       "status": "final",
       "stadium": "Bank of America Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_10_CAR_NO",
         "date": "2026-11-15",
@@ -7110,7 +7110,7 @@
       "status": "final",
       "stadium": "M&T Bank Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_07_BAL_TB",
         "date": "2024-10-21",
@@ -7145,7 +7145,7 @@
       "status": "final",
       "stadium": "Ford Field",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_08_TEN_DET",
         "date": "2024-10-27",
@@ -7180,7 +7180,7 @@
       "status": "final",
       "stadium": "Allegiant Stadium",
       "roof": "dome",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_02_LV_LAC",
         "date": "2026-09-20",
@@ -7215,7 +7215,7 @@
       "status": "final",
       "stadium": "Levi's Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2026_01_SF_LA",
         "date": "2026-09-10",
@@ -7250,7 +7250,7 @@
       "status": "final",
       "stadium": "Lumen Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2024_05_NYG_SEA",
         "date": "2024-10-06",
@@ -7285,7 +7285,7 @@
       "status": "final",
       "stadium": "Lambeau Field",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2022_08_GB_BUF",
         "date": "2022-10-30",
@@ -7320,7 +7320,7 @@
       "status": "final",
       "stadium": "EverBank Stadium",
       "roof": "outdoors",
-      "surface": "",
+      "surface": null,
       "lastMeeting": {
         "id": "2023_08_JAX_PIT",
         "date": "2023-10-29",
