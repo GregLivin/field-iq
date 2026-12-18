@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "asOf": "2026-12-17T16:40:43.824822+00:00",
+  "asOf": "2026-12-18T16:20:36.852114+00:00",
   "provider": "nflverse",
   "games": {
     "2026_01_NE_SEA": {
@@ -373,14 +373,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -421,6 +421,25 @@
       },
       "recentForm": {
         "SF": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
@@ -494,25 +513,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -3392,13 +3392,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -3513,6 +3513,25 @@
         ],
         "LAC": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
             "season": 2026,
@@ -3587,25 +3606,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ]
       },
@@ -8776,13 +8776,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -8897,6 +8897,25 @@
         ],
         "LAC": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
             "season": 2026,
@@ -8971,25 +8990,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ]
       },
@@ -9125,14 +9125,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -9247,6 +9247,25 @@
         ],
         "SF": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
             "season": 2026,
@@ -9319,25 +9338,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -12482,13 +12482,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -12529,6 +12529,25 @@
       },
       "recentForm": {
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -12604,25 +12623,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "BUF": [
@@ -14135,14 +14135,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -14257,6 +14257,25 @@
         ],
         "SF": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
             "season": 2026,
@@ -14329,25 +14348,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -19797,14 +19797,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -19919,6 +19919,25 @@
         ],
         "SF": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
             "season": 2026,
@@ -19991,25 +20010,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -20438,13 +20438,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -20485,6 +20485,25 @@
       },
       "recentForm": {
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -20560,25 +20579,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "SEA": [
@@ -24916,13 +24916,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -25037,6 +25037,25 @@
         ],
         "LAC": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
             "season": 2026,
@@ -25111,25 +25130,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ]
       },
@@ -25591,14 +25591,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -25639,6 +25639,25 @@
       },
       "recentForm": {
         "SF": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
@@ -25712,25 +25731,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -30324,13 +30324,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -30371,6 +30371,25 @@
       },
       "recentForm": {
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -30446,25 +30465,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "KC": [
@@ -31035,14 +31035,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -31157,6 +31157,25 @@
         ],
         "SF": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
             "season": 2026,
@@ -31229,25 +31248,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -33703,14 +33703,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -33751,6 +33751,25 @@
       },
       "recentForm": {
         "SF": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
@@ -33824,25 +33843,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -39184,13 +39184,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -39231,6 +39231,25 @@
       },
       "recentForm": {
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -39306,25 +39325,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "LA": [
@@ -43844,13 +43844,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -43965,6 +43965,25 @@
         ],
         "LAC": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
             "season": 2026,
@@ -44039,25 +44058,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ]
       },
@@ -44857,14 +44857,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -44979,6 +44979,25 @@
         ],
         "SF": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
             "season": 2026,
@@ -45051,25 +45070,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -49553,14 +49553,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -49601,6 +49601,25 @@
       },
       "recentForm": {
         "SF": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
@@ -49674,25 +49693,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -50242,13 +50242,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -50289,6 +50289,25 @@
       },
       "recentForm": {
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -50364,25 +50383,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "BAL": [
@@ -53284,13 +53284,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -53405,6 +53405,25 @@
         ],
         "LAC": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
             "season": 2026,
@@ -53479,25 +53498,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ]
       },
@@ -54273,14 +54273,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -54395,6 +54395,25 @@
         ],
         "SF": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
             "season": 2026,
@@ -54467,25 +54486,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -58716,13 +58716,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -58837,6 +58837,25 @@
         ],
         "LAC": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
             "season": 2026,
@@ -58911,25 +58930,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ]
       },
@@ -59065,14 +59065,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -59187,6 +59187,25 @@
         ],
         "SF": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
             "season": 2026,
@@ -59259,25 +59278,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -62108,13 +62108,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -62155,6 +62155,25 @@
       },
       "recentForm": {
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -62230,25 +62249,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "TB": [
@@ -62433,14 +62433,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -62481,6 +62481,25 @@
       },
       "recentForm": {
         "SF": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
@@ -62554,25 +62573,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -68374,13 +68374,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -68421,6 +68421,25 @@
       },
       "recentForm": {
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -68496,25 +68515,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "LV": [
@@ -68747,14 +68747,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -68869,6 +68869,25 @@
         ],
         "SF": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
             "season": 2026,
@@ -68941,25 +68960,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -70028,17 +70028,17 @@
         "gameType": "REG",
         "awayTeam": "San Francisco 49ers",
         "awayAbbreviation": "SF",
-        "awayScore": null,
+        "awayScore": 31,
         "homeTeam": "Los Angeles Chargers",
         "homeAbbreviation": "LAC",
-        "homeScore": null,
-        "winner": null,
-        "winnerAbbreviation": null,
+        "homeScore": 21,
+        "winner": "San Francisco 49ers",
+        "winnerAbbreviation": "SF",
         "time": "20:15",
-        "status": "upcoming",
+        "status": "final",
         "stadium": "SoFi Stadium",
         "roof": "dome",
-        "surface": "matrixturf",
+        "surface": null,
         "lastMeeting": {
           "id": "2022_10_LAC_SF",
           "date": "2022-11-13",
@@ -70063,14 +70063,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -70088,13 +70088,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -70111,6 +70111,25 @@
       },
       "recentForm": {
         "SF": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
@@ -70186,28 +70205,28 @@
             "totalEpa": 16.44,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
           }
         ],
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -70283,29 +70302,22 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ]
       },
       "headToHead": [
+        {
+          "id": "2026_15_SF_LAC",
+          "date": "2026-12-17",
+          "season": 2026,
+          "week": 15,
+          "gameType": "REG",
+          "awayAbbreviation": "SF",
+          "awayScore": 31,
+          "homeAbbreviation": "LAC",
+          "homeScore": 21,
+          "winnerAbbreviation": "SF"
+        },
         {
           "id": "2022_10_LAC_SF",
           "date": "2022-11-13",
@@ -70319,29 +70331,7 @@
           "winnerAbbreviation": "SF"
         }
       ],
-      "prediction": {
-        "id": "2026_15_SF_LAC",
-        "awayTeam": "San Francisco 49ers",
-        "awayAbbreviation": "SF",
-        "homeTeam": "Los Angeles Chargers",
-        "homeAbbreviation": "LAC",
-        "kickoff": "2026-12-17 20:15",
-        "predictedWinner": "San Francisco 49ers",
-        "homeWinProbability": 20,
-        "awayWinProbability": 80,
-        "classifierHomeProbability": 18,
-        "scoreModelHomeProbability": 24,
-        "projectedHomeScore": 20.1,
-        "projectedAwayScore": 29.3,
-        "projectedMargin": -8.7,
-        "projectedTotal": 50.4,
-        "confidence": "High",
-        "factors": [
-          "Elo team strength",
-          "Recent scoring margin",
-          "Quarterback efficiency"
-        ]
-      }
+      "prediction": null
     },
     "2026_15_SEA_PHI": {
       "game": {
@@ -70675,14 +70665,14 @@
         "homeAbbreviation": "PHI",
         "kickoff": "2026-12-19 17:00",
         "predictedWinner": "Seattle Seahawks",
-        "homeWinProbability": 22,
-        "awayWinProbability": 78,
-        "classifierHomeProbability": 20,
+        "homeWinProbability": 21,
+        "awayWinProbability": 79,
+        "classifierHomeProbability": 19,
         "scoreModelHomeProbability": 25,
-        "projectedHomeScore": 18.8,
-        "projectedAwayScore": 24.2,
+        "projectedHomeScore": 18.7,
+        "projectedAwayScore": 24.1,
         "projectedMargin": -8.3,
-        "projectedTotal": 43.2,
+        "projectedTotal": 43.1,
         "confidence": "High",
         "factors": [
           "Recent scoring margin",
@@ -70999,9 +70989,9 @@
         "homeAbbreviation": "BUF",
         "kickoff": "2026-12-19 20:20",
         "predictedWinner": "Buffalo Bills",
-        "homeWinProbability": 73,
-        "awayWinProbability": 27,
-        "classifierHomeProbability": 77,
+        "homeWinProbability": 74,
+        "awayWinProbability": 26,
+        "classifierHomeProbability": 78,
         "scoreModelHomeProbability": 67,
         "projectedHomeScore": 24.3,
         "projectedAwayScore": 20.5,
@@ -71375,10 +71365,10 @@
         "awayWinProbability": 22,
         "classifierHomeProbability": 78,
         "scoreModelHomeProbability": 78,
-        "projectedHomeScore": 27.5,
-        "projectedAwayScore": 16.8,
+        "projectedHomeScore": 27.3,
+        "projectedAwayScore": 16.9,
         "projectedMargin": 9.8,
-        "projectedTotal": 43.6,
+        "projectedTotal": 43.7,
         "confidence": "High",
         "factors": [
           "Recent scoring margin",
@@ -71750,7 +71740,7 @@
         "projectedHomeScore": 20.1,
         "projectedAwayScore": 20.4,
         "projectedMargin": 0.8,
-        "projectedTotal": 40.6,
+        "projectedTotal": 40.4,
         "confidence": "Medium",
         "factors": [
           "Turnover trend",
@@ -72415,14 +72405,14 @@
         "homeAbbreviation": "NYG",
         "kickoff": "2026-12-20 13:00",
         "predictedWinner": "Cleveland Browns",
-        "homeWinProbability": 45,
-        "awayWinProbability": 55,
-        "classifierHomeProbability": 50,
-        "scoreModelHomeProbability": 35,
-        "projectedHomeScore": 18.4,
+        "homeWinProbability": 46,
+        "awayWinProbability": 54,
+        "classifierHomeProbability": 51,
+        "scoreModelHomeProbability": 36,
+        "projectedHomeScore": 18.3,
         "projectedAwayScore": 25.2,
-        "projectedMargin": -4.8,
-        "projectedTotal": 43.2,
+        "projectedMargin": -4.4,
+        "projectedTotal": 43.0,
         "confidence": "Low",
         "factors": [
           "Recent scoring margin",
@@ -73162,11 +73152,11 @@
         "homeWinProbability": 31,
         "awayWinProbability": 69,
         "classifierHomeProbability": 27,
-        "scoreModelHomeProbability": 39,
-        "projectedHomeScore": 23.8,
-        "projectedAwayScore": 24.9,
-        "projectedMargin": -3.5,
-        "projectedTotal": 49.0,
+        "scoreModelHomeProbability": 38,
+        "projectedHomeScore": 21.9,
+        "projectedAwayScore": 24.7,
+        "projectedMargin": -3.7,
+        "projectedTotal": 47.0,
         "confidence": "High",
         "factors": [
           "Turnover trend",
@@ -73869,12 +73859,12 @@
         "predictedWinner": "Tampa Bay Buccaneers",
         "homeWinProbability": 70,
         "awayWinProbability": 30,
-        "classifierHomeProbability": 68,
+        "classifierHomeProbability": 67,
         "scoreModelHomeProbability": 75,
-        "projectedHomeScore": 28.1,
+        "projectedHomeScore": 27.8,
         "projectedAwayScore": 19.4,
         "projectedMargin": 8.4,
-        "projectedTotal": 48.1,
+        "projectedTotal": 48.0,
         "confidence": "High",
         "factors": [
           "Elo team strength",
@@ -75662,7 +75652,7 @@
         "projectedHomeScore": 25.6,
         "projectedAwayScore": 16.5,
         "projectedMargin": 8.6,
-        "projectedTotal": 43.1,
+        "projectedTotal": 43.4,
         "confidence": "High",
         "factors": [
           "Recent scoring margin",
@@ -78662,13 +78652,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -78709,6 +78699,25 @@
       },
       "recentForm": {
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -78784,25 +78793,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "MIA": [
@@ -80025,14 +80015,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -80073,6 +80063,25 @@
       },
       "recentForm": {
         "SF": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
@@ -80146,25 +80155,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -82320,13 +82310,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -82441,6 +82431,25 @@
         ],
         "LAC": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
             "season": 2026,
@@ -82515,25 +82524,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ]
       },
@@ -85651,14 +85641,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -85773,6 +85763,25 @@
         ],
         "SF": [
           {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
             "season": 2026,
@@ -85845,25 +85854,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
@@ -88368,13 +88358,13 @@
           "current": {
             "season": 2026,
             "wins": 2,
-            "losses": 11,
+            "losses": 12,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.154,
-            "pointsFor": 231,
-            "pointsAgainst": 339,
-            "pointDifferential": -108
+            "gamesPlayed": 14,
+            "winPct": 0.143,
+            "pointsFor": 252,
+            "pointsAgainst": 370,
+            "pointDifferential": -118
           },
           "previous": {
             "season": 2025,
@@ -88415,6 +88405,25 @@
       },
       "recentForm": {
         "LAC": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "LAC",
+            "opponentAbbreviation": "SF",
+            "homeAway": "Home",
+            "teamScore": 21,
+            "opponentScore": 31,
+            "result": "L",
+            "passingYards": 291.0,
+            "rushingYards": 58.0,
+            "totalYards": 349.0,
+            "totalEpa": -5.75,
+            "turnovers": 2.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_LAC_LV",
             "date": "2026-12-13",
@@ -88490,25 +88499,6 @@
             "totalEpa": 7.75,
             "turnovers": 0,
             "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_LAC_BAL",
-            "date": "2026-11-16",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "LAC",
-            "opponentAbbreviation": "BAL",
-            "homeAway": "Away",
-            "teamScore": 23,
-            "opponentScore": 20,
-            "result": "W",
-            "passingYards": 129.0,
-            "rushingYards": 160.0,
-            "totalYards": 289.0,
-            "totalEpa": 0.43,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "DEN": [
@@ -90817,14 +90807,14 @@
         "SF": {
           "current": {
             "season": 2026,
-            "wins": 12,
+            "wins": 13,
             "losses": 1,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.923,
-            "pointsFor": 396,
-            "pointsAgainst": 258,
-            "pointDifferential": 138
+            "gamesPlayed": 14,
+            "winPct": 0.929,
+            "pointsFor": 427,
+            "pointsAgainst": 279,
+            "pointDifferential": 148
           },
           "previous": {
             "season": 2025,
@@ -90865,6 +90855,25 @@
       },
       "recentForm": {
         "SF": [
+          {
+            "id": "2026_15_SF_LAC",
+            "date": "2026-12-17",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SF",
+            "opponentAbbreviation": "LAC",
+            "homeAway": "Away",
+            "teamScore": 31,
+            "opponentScore": 21,
+            "result": "W",
+            "passingYards": 327.0,
+            "rushingYards": 121.0,
+            "totalYards": 448.0,
+            "totalEpa": 6.74,
+            "turnovers": 2.0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_LA_SF",
             "date": "2026-12-13",
@@ -90938,25 +90947,6 @@
             "rushingYards": 90.0,
             "totalYards": 350.0,
             "totalEpa": 16.44,
-            "turnovers": 0,
-            "defensiveSacks": 1.0
-          },
-          {
-            "id": "2026_10_SF_DAL",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "SF",
-            "opponentAbbreviation": "DAL",
-            "homeAway": "Away",
-            "teamScore": 46,
-            "opponentScore": 40,
-            "result": "W",
-            "passingYards": 389.0,
-            "rushingYards": 214.0,
-            "totalYards": 603.0,
-            "totalEpa": 28.92,
             "turnovers": 0,
             "defensiveSacks": 1.0
           }
