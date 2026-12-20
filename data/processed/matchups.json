@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "asOf": "2026-12-19T15:30:16.627468+00:00",
+  "asOf": "2026-12-20T15:43:40.038055+00:00",
   "provider": "nflverse",
   "games": {
     "2026_01_NE_SEA": {
@@ -71,14 +71,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -193,6 +193,25 @@
         ],
         "SEA": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
             "season": 2026,
@@ -267,25 +286,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -1387,14 +1387,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -1435,6 +1435,25 @@
       },
       "recentForm": {
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -1510,25 +1529,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ],
         "HOU": [
@@ -1726,13 +1726,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -1773,6 +1773,25 @@
       },
       "recentForm": {
         "CHI": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
@@ -1848,25 +1867,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ],
         "CAR": [
@@ -4418,13 +4418,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -4539,6 +4539,25 @@
         ],
         "PHI": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
             "season": 2026,
@@ -4613,25 +4632,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ]
       },
@@ -5467,14 +5467,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -5589,6 +5589,25 @@
         ],
         "BUF": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
+          {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
             "season": 2026,
@@ -5663,25 +5682,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -7098,13 +7098,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -7219,6 +7219,25 @@
         ],
         "CHI": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
             "season": 2026,
@@ -7293,25 +7312,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -7738,13 +7738,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -7785,6 +7785,25 @@
       },
       "recentForm": {
         "PHI": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
@@ -7860,25 +7879,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ],
         "TEN": [
@@ -9439,14 +9439,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -9487,6 +9487,25 @@
       },
       "recentForm": {
         "SEA": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
@@ -9562,25 +9581,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ],
         "ARI": [
@@ -12505,14 +12505,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -12627,6 +12627,25 @@
         ],
         "BUF": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
+          {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
             "season": 2026,
@@ -12701,25 +12720,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -13447,14 +13447,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -13495,6 +13495,25 @@
       },
       "recentForm": {
         "SEA": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
@@ -13570,25 +13589,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ],
         "WAS": [
@@ -15766,13 +15766,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -15790,13 +15790,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -15813,6 +15813,25 @@
       },
       "recentForm": {
         "PHI": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
@@ -15888,28 +15907,28 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ],
         "CHI": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
@@ -15985,25 +16004,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -18144,13 +18144,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -18265,6 +18265,25 @@
         ],
         "PHI": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
             "season": 2026,
@@ -18339,25 +18358,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ]
       },
@@ -18493,14 +18493,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -18615,6 +18615,25 @@
         ],
         "BUF": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
+          {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
             "season": 2026,
@@ -18689,25 +18708,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -18844,13 +18844,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -18965,6 +18965,25 @@
         ],
         "CHI": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
             "season": 2026,
@@ -19039,25 +19058,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -20461,14 +20461,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -20583,6 +20583,25 @@
         ],
         "SEA": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
             "season": 2026,
@@ -20657,25 +20676,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -21778,13 +21778,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -21825,6 +21825,25 @@
       },
       "recentForm": {
         "PHI": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
@@ -21900,25 +21919,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ],
         "JAX": [
@@ -22104,13 +22104,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -22151,6 +22151,25 @@
       },
       "recentForm": {
         "CHI": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
@@ -22226,25 +22245,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ],
         "GB": [
@@ -25615,14 +25615,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -25737,6 +25737,25 @@
         ],
         "SEA": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
             "season": 2026,
@@ -25811,25 +25830,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -26255,14 +26255,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -26303,6 +26303,25 @@
       },
       "recentForm": {
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -26378,25 +26397,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ],
         "LA": [
@@ -26593,14 +26593,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -26641,6 +26641,25 @@
       },
       "recentForm": {
         "SEA": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
@@ -26716,25 +26735,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ],
         "DEN": [
@@ -27644,13 +27644,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -27765,6 +27765,25 @@
         ],
         "PHI": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
             "season": 2026,
@@ -27839,25 +27858,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ]
       },
@@ -27946,13 +27946,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -27993,6 +27993,25 @@
       },
       "recentForm": {
         "CHI": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
@@ -28068,25 +28087,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ],
         "ATL": [
@@ -29997,14 +29997,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -30045,6 +30045,25 @@
       },
       "recentForm": {
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -30120,25 +30139,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ],
         "LV": [
@@ -31386,13 +31386,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -31507,6 +31507,25 @@
         ],
         "CHI": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
             "season": 2026,
@@ -31581,25 +31600,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -35417,14 +35417,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -35539,6 +35539,25 @@
         ],
         "SEA": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
             "season": 2026,
@@ -35613,25 +35632,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -35732,13 +35732,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -35853,6 +35853,25 @@
         ],
         "PHI": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
             "season": 2026,
@@ -35927,25 +35946,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ]
       },
@@ -37131,14 +37131,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -37253,6 +37253,25 @@
         ],
         "BUF": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
+          {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
             "season": 2026,
@@ -37327,25 +37346,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -40198,13 +40198,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -40245,6 +40245,25 @@
       },
       "recentForm": {
         "PHI": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
@@ -40320,25 +40339,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ],
         "WAS": [
@@ -40548,13 +40548,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -40571,14 +40571,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -40595,6 +40595,25 @@
       },
       "recentForm": {
         "CHI": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
@@ -40670,28 +40689,28 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ],
         "SEA": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
@@ -40767,25 +40786,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -43168,13 +43168,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -43289,6 +43289,25 @@
         ],
         "PHI": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
             "season": 2026,
@@ -43363,25 +43382,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ]
       },
@@ -44193,14 +44193,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -44315,6 +44315,25 @@
         ],
         "SEA": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
             "season": 2026,
@@ -44389,25 +44408,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -45172,13 +45172,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -45293,6 +45293,25 @@
         ],
         "CHI": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
             "season": 2026,
@@ -45367,25 +45386,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -45485,14 +45485,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -45533,6 +45533,25 @@
       },
       "recentForm": {
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -45608,25 +45627,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ],
         "MIN": [
@@ -46463,14 +46463,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -46511,6 +46511,25 @@
       },
       "recentForm": {
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -46586,25 +46605,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ],
         "NYJ": [
@@ -49239,14 +49239,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -49287,6 +49287,25 @@
       },
       "recentForm": {
         "SEA": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
@@ -49362,25 +49381,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ],
         "LV": [
@@ -51581,14 +51581,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -51703,6 +51703,25 @@
         ],
         "BUF": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
+          {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
             "season": 2026,
@@ -51777,25 +51796,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -51932,13 +51932,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -52053,6 +52053,25 @@
         ],
         "CHI": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
             "season": 2026,
@@ -52127,25 +52146,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -52282,13 +52282,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -52403,6 +52403,25 @@
         ],
         "PHI": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
             "season": 2026,
@@ -52477,25 +52496,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ]
       },
@@ -55264,13 +55264,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -55311,6 +55311,25 @@
       },
       "recentForm": {
         "CHI": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
@@ -55386,25 +55405,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ],
         "DET": [
@@ -55614,13 +55614,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -55661,6 +55661,25 @@
       },
       "recentForm": {
         "PHI": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
@@ -55736,25 +55755,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ],
         "DAL": [
@@ -55987,14 +55987,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -56109,6 +56109,25 @@
         ],
         "BUF": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
+          {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
             "season": 2026,
@@ -56183,25 +56202,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -59041,14 +59041,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -59089,6 +59089,25 @@
       },
       "recentForm": {
         "SEA": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
@@ -59164,25 +59183,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ],
         "SF": [
@@ -61806,13 +61806,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -61927,6 +61927,25 @@
         ],
         "CHI": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
             "season": 2026,
@@ -62001,25 +62020,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -63424,13 +63424,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -63471,6 +63471,25 @@
       },
       "recentForm": {
         "PHI": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
@@ -63546,25 +63565,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ],
         "ARI": [
@@ -63761,14 +63761,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -63809,6 +63809,25 @@
       },
       "recentForm": {
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -63884,25 +63903,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ],
         "NE": [
@@ -64799,14 +64799,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -64921,6 +64921,25 @@
         ],
         "SEA": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
             "season": 2026,
@@ -64995,25 +65014,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -65730,13 +65730,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -65777,6 +65777,25 @@
       },
       "recentForm": {
         "CHI": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
@@ -65852,25 +65871,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ],
         "MIA": [
@@ -66732,13 +66732,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -66853,6 +66853,25 @@
         ],
         "PHI": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
             "season": 2026,
@@ -66927,25 +66946,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ]
       },
@@ -69097,14 +69097,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -69219,6 +69219,25 @@
         ],
         "SEA": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
             "season": 2026,
@@ -69293,25 +69312,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -69423,14 +69423,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -69471,6 +69471,25 @@
       },
       "recentForm": {
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -69546,25 +69565,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ],
         "GB": [
@@ -70342,17 +70342,17 @@
         "gameType": "REG",
         "awayTeam": "Seattle Seahawks",
         "awayAbbreviation": "SEA",
-        "awayScore": null,
+        "awayScore": 25,
         "homeTeam": "Philadelphia Eagles",
         "homeAbbreviation": "PHI",
-        "homeScore": null,
-        "winner": null,
-        "winnerAbbreviation": null,
+        "homeScore": 17,
+        "winner": "Seattle Seahawks",
+        "winnerAbbreviation": "SEA",
         "time": "17:00",
-        "status": "upcoming",
+        "status": "final",
         "stadium": "Lincoln Financial Field",
         "roof": "outdoors",
-        "surface": "grass",
+        "surface": null,
         "lastMeeting": {
           "id": "2023_15_PHI_SEA",
           "date": "2023-12-18",
@@ -70377,14 +70377,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -70402,13 +70402,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -70425,6 +70425,25 @@
       },
       "recentForm": {
         "SEA": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
@@ -70500,28 +70519,28 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ],
         "PHI": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
@@ -70597,29 +70616,22 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ]
       },
       "headToHead": [
+        {
+          "id": "2026_15_SEA_PHI",
+          "date": "2026-12-19",
+          "season": 2026,
+          "week": 15,
+          "gameType": "REG",
+          "awayAbbreviation": "SEA",
+          "awayScore": 25,
+          "homeAbbreviation": "PHI",
+          "homeScore": 17,
+          "winnerAbbreviation": "SEA"
+        },
         {
           "id": "2023_15_PHI_SEA",
           "date": "2023-12-18",
@@ -70657,29 +70669,7 @@
           "winnerAbbreviation": "SEA"
         }
       ],
-      "prediction": {
-        "id": "2026_15_SEA_PHI",
-        "awayTeam": "Seattle Seahawks",
-        "awayAbbreviation": "SEA",
-        "homeTeam": "Philadelphia Eagles",
-        "homeAbbreviation": "PHI",
-        "kickoff": "2026-12-19 17:00",
-        "predictedWinner": "Seattle Seahawks",
-        "homeWinProbability": 21,
-        "awayWinProbability": 79,
-        "classifierHomeProbability": 19,
-        "scoreModelHomeProbability": 25,
-        "projectedHomeScore": 18.7,
-        "projectedAwayScore": 24.1,
-        "projectedMargin": -8.3,
-        "projectedTotal": 43.1,
-        "confidence": "High",
-        "factors": [
-          "Recent scoring margin",
-          "Quarterback efficiency",
-          "EPA per play"
-        ]
-      }
+      "prediction": null
     },
     "2026_15_CHI_BUF": {
       "game": {
@@ -70690,17 +70680,17 @@
         "gameType": "REG",
         "awayTeam": "Chicago Bears",
         "awayAbbreviation": "CHI",
-        "awayScore": null,
+        "awayScore": 28,
         "homeTeam": "Buffalo Bills",
         "homeAbbreviation": "BUF",
-        "homeScore": null,
-        "winner": null,
-        "winnerAbbreviation": null,
+        "homeScore": 34,
+        "winner": "Buffalo Bills",
+        "winnerAbbreviation": "BUF",
         "time": "20:20",
-        "status": "upcoming",
+        "status": "final",
         "stadium": "Highmark Stadium",
         "roof": "outdoors",
-        "surface": "a_turf",
+        "surface": null,
         "lastMeeting": {
           "id": "2022_16_BUF_CHI",
           "date": "2022-12-24",
@@ -70726,13 +70716,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -70749,14 +70739,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -70773,6 +70763,25 @@
       },
       "recentForm": {
         "CHI": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
@@ -70848,28 +70857,28 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ],
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -70945,29 +70954,22 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
       "headToHead": [
+        {
+          "id": "2026_15_CHI_BUF",
+          "date": "2026-12-19",
+          "season": 2026,
+          "week": 15,
+          "gameType": "REG",
+          "awayAbbreviation": "CHI",
+          "awayScore": 28,
+          "homeAbbreviation": "BUF",
+          "homeScore": 34,
+          "winnerAbbreviation": "BUF"
+        },
         {
           "id": "2022_16_BUF_CHI",
           "date": "2022-12-24",
@@ -70981,29 +70983,7 @@
           "winnerAbbreviation": "BUF"
         }
       ],
-      "prediction": {
-        "id": "2026_15_CHI_BUF",
-        "awayTeam": "Chicago Bears",
-        "awayAbbreviation": "CHI",
-        "homeTeam": "Buffalo Bills",
-        "homeAbbreviation": "BUF",
-        "kickoff": "2026-12-19 20:20",
-        "predictedWinner": "Buffalo Bills",
-        "homeWinProbability": 74,
-        "awayWinProbability": 26,
-        "classifierHomeProbability": 78,
-        "scoreModelHomeProbability": 67,
-        "projectedHomeScore": 24.3,
-        "projectedAwayScore": 20.4,
-        "projectedMargin": 5.4,
-        "projectedTotal": 47.2,
-        "confidence": "High",
-        "factors": [
-          "Elo team strength",
-          "Success rate",
-          "EPA per play"
-        ]
-      }
+      "prediction": null
     },
     "2026_15_ATL_WAS": {
       "game": {
@@ -71368,7 +71348,7 @@
         "projectedHomeScore": 27.3,
         "projectedAwayScore": 16.9,
         "projectedMargin": 9.8,
-        "projectedTotal": 43.7,
+        "projectedTotal": 43.8,
         "confidence": "High",
         "factors": [
           "Recent scoring margin",
@@ -71736,11 +71716,11 @@
         "homeWinProbability": 63,
         "awayWinProbability": 37,
         "classifierHomeProbability": 68,
-        "scoreModelHomeProbability": 53,
-        "projectedHomeScore": 20.1,
-        "projectedAwayScore": 20.6,
-        "projectedMargin": 0.8,
-        "projectedTotal": 40.4,
+        "scoreModelHomeProbability": 52,
+        "projectedHomeScore": 20.2,
+        "projectedAwayScore": 20.8,
+        "projectedMargin": 0.7,
+        "projectedTotal": 40.7,
         "confidence": "Medium",
         "factors": [
           "Turnover trend",
@@ -72408,11 +72388,11 @@
         "homeWinProbability": 45,
         "awayWinProbability": 55,
         "classifierHomeProbability": 50,
-        "scoreModelHomeProbability": 35,
-        "projectedHomeScore": 18.4,
-        "projectedAwayScore": 25.2,
-        "projectedMargin": -4.8,
-        "projectedTotal": 43.4,
+        "scoreModelHomeProbability": 37,
+        "projectedHomeScore": 18.6,
+        "projectedAwayScore": 25.0,
+        "projectedMargin": -4.3,
+        "projectedTotal": 43.0,
         "confidence": "Low",
         "factors": [
           "Recent scoring margin",
@@ -72780,7 +72760,7 @@
         "homeWinProbability": 40,
         "awayWinProbability": 60,
         "classifierHomeProbability": 40,
-        "scoreModelHomeProbability": 41,
+        "scoreModelHomeProbability": 40,
         "projectedHomeScore": 20.3,
         "projectedAwayScore": 22.3,
         "projectedMargin": -3.0,
@@ -73864,7 +73844,7 @@
         "projectedHomeScore": 27.8,
         "projectedAwayScore": 19.4,
         "projectedMargin": 8.4,
-        "projectedTotal": 48.1,
+        "projectedTotal": 48.0,
         "confidence": "High",
         "factors": [
           "Elo team strength",
@@ -74193,13 +74173,13 @@
         "homeAbbreviation": "ARI",
         "kickoff": "2026-12-20 16:05",
         "predictedWinner": "Arizona Cardinals",
-        "homeWinProbability": 56,
-        "awayWinProbability": 44,
-        "classifierHomeProbability": 56,
-        "scoreModelHomeProbability": 58,
+        "homeWinProbability": 55,
+        "awayWinProbability": 45,
+        "classifierHomeProbability": 54,
+        "scoreModelHomeProbability": 57,
         "projectedHomeScore": 20.7,
-        "projectedAwayScore": 19.3,
-        "projectedMargin": 2.5,
+        "projectedAwayScore": 19.4,
+        "projectedMargin": 2.1,
         "projectedTotal": 41.0,
         "confidence": "Low",
         "factors": [
@@ -75645,12 +75625,12 @@
         "homeAbbreviation": "KC",
         "kickoff": "2026-12-21 20:15",
         "predictedWinner": "Kansas City Chiefs",
-        "homeWinProbability": 85,
-        "awayWinProbability": 15,
-        "classifierHomeProbability": 90,
+        "homeWinProbability": 86,
+        "awayWinProbability": 14,
+        "classifierHomeProbability": 92,
         "scoreModelHomeProbability": 75,
-        "projectedHomeScore": 25.5,
-        "projectedAwayScore": 16.6,
+        "projectedHomeScore": 25.6,
+        "projectedAwayScore": 16.5,
         "projectedMargin": 8.6,
         "projectedTotal": 43.4,
         "confidence": "High",
@@ -75730,13 +75710,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -75851,6 +75831,25 @@
         ],
         "PHI": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
             "season": 2026,
@@ -75925,25 +75924,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ]
       },
@@ -76032,13 +76012,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -76153,6 +76133,25 @@
         ],
         "CHI": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
             "season": 2026,
@@ -76227,25 +76226,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -76357,14 +76337,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -76405,6 +76385,25 @@
       },
       "recentForm": {
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -76480,25 +76479,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ],
         "DEN": [
@@ -76707,14 +76687,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -76829,6 +76809,25 @@
         ],
         "SEA": [
           {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
             "season": 2026,
@@ -76903,25 +76902,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -81307,14 +81287,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -81355,6 +81335,25 @@
       },
       "recentForm": {
         "BUF": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
           {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
@@ -81430,25 +81429,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ],
         "MIA": [
@@ -84325,14 +84305,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -84373,6 +84353,25 @@
       },
       "recentForm": {
         "SEA": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
@@ -84448,25 +84447,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ],
         "CAR": [
@@ -85292,13 +85272,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -85413,6 +85393,25 @@
         ],
         "CHI": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
+          {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
             "season": 2026,
@@ -85487,25 +85486,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -85618,13 +85598,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -85665,6 +85645,25 @@
       },
       "recentForm": {
         "PHI": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
@@ -85740,25 +85739,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ],
         "SF": [
@@ -86608,13 +86588,13 @@
           "current": {
             "season": 2026,
             "wins": 11,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 357,
-            "pointsAgainst": 264,
-            "pointDifferential": 93
+            "gamesPlayed": 14,
+            "winPct": 0.786,
+            "pointsFor": 385,
+            "pointsAgainst": 298,
+            "pointDifferential": 87
           },
           "previous": {
             "season": 2025,
@@ -86655,6 +86635,25 @@
       },
       "recentForm": {
         "CHI": [
+          {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "CHI",
+            "opponentAbbreviation": "BUF",
+            "homeAway": "Away",
+            "teamScore": 28,
+            "opponentScore": 34,
+            "result": "L",
+            "passingYards": 391.0,
+            "rushingYards": 115.0,
+            "totalYards": 506.0,
+            "totalEpa": 15.04,
+            "turnovers": 0,
+            "defensiveSacks": 3.0
+          },
           {
             "id": "2026_14_CHI_MIA",
             "date": "2026-12-13",
@@ -86730,25 +86729,6 @@
             "totalEpa": -7.03,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_TB_CHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "CHI",
-            "opponentAbbreviation": "TB",
-            "homeAway": "Home",
-            "teamScore": 27,
-            "opponentScore": 24,
-            "result": "W",
-            "passingYards": 279.0,
-            "rushingYards": 72.0,
-            "totalYards": 351.0,
-            "totalEpa": -8.2,
-            "turnovers": 5.0,
-            "defensiveSacks": 4.0
           }
         ],
         "MIN": [
@@ -89431,14 +89411,14 @@
         "BUF": {
           "current": {
             "season": 2026,
-            "wins": 11,
+            "wins": 12,
             "losses": 2,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.846,
-            "pointsFor": 390,
-            "pointsAgainst": 281,
-            "pointDifferential": 109
+            "gamesPlayed": 14,
+            "winPct": 0.857,
+            "pointsFor": 424,
+            "pointsAgainst": 309,
+            "pointDifferential": 115
           },
           "previous": {
             "season": 2025,
@@ -89553,6 +89533,25 @@
         ],
         "BUF": [
           {
+            "id": "2026_15_CHI_BUF",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "BUF",
+            "opponentAbbreviation": "CHI",
+            "homeAway": "Home",
+            "teamScore": 34,
+            "opponentScore": 28,
+            "result": "W",
+            "passingYards": 296.0,
+            "rushingYards": 169.0,
+            "totalYards": 465.0,
+            "totalEpa": 15.87,
+            "turnovers": 1.0,
+            "defensiveSacks": 5.0
+          },
+          {
             "id": "2026_14_BUF_GB",
             "date": "2026-12-13",
             "season": 2026,
@@ -89627,25 +89626,6 @@
             "totalEpa": 2.18,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_10_BUF_NYJ",
-            "date": "2026-11-15",
-            "season": 2026,
-            "week": 10,
-            "gameType": "REG",
-            "teamAbbreviation": "BUF",
-            "opponentAbbreviation": "NYJ",
-            "homeAway": "Away",
-            "teamScore": 31,
-            "opponentScore": 12,
-            "result": "W",
-            "passingYards": 196.0,
-            "rushingYards": 201.0,
-            "totalYards": 397.0,
-            "totalEpa": 14.29,
-            "turnovers": 2.0,
-            "defensiveSacks": 4.0
           }
         ]
       },
@@ -89758,13 +89738,13 @@
           "current": {
             "season": 2026,
             "wins": 4,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.308,
-            "pointsFor": 244,
-            "pointsAgainst": 341,
-            "pointDifferential": -97
+            "gamesPlayed": 14,
+            "winPct": 0.286,
+            "pointsFor": 261,
+            "pointsAgainst": 366,
+            "pointDifferential": -105
           },
           "previous": {
             "season": 2025,
@@ -89805,6 +89785,25 @@
       },
       "recentForm": {
         "PHI": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "PHI",
+            "opponentAbbreviation": "SEA",
+            "homeAway": "Home",
+            "teamScore": 17,
+            "opponentScore": 25,
+            "result": "L",
+            "passingYards": 254.0,
+            "rushingYards": 132.0,
+            "totalYards": 386.0,
+            "totalEpa": 4.24,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_14_IND_PHI",
             "date": "2026-12-13",
@@ -89880,25 +89879,6 @@
             "totalEpa": -7.1,
             "turnovers": 1.0,
             "defensiveSacks": 5.0
-          },
-          {
-            "id": "2026_09_NYG_PHI",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "PHI",
-            "opponentAbbreviation": "NYG",
-            "homeAway": "Home",
-            "teamScore": 11,
-            "opponentScore": 19,
-            "result": "L",
-            "passingYards": 169.0,
-            "rushingYards": 92.0,
-            "totalYards": 261.0,
-            "totalEpa": -14.8,
-            "turnovers": 1.0,
-            "defensiveSacks": 6.0
           }
         ],
         "NYG": [
@@ -90457,14 +90437,14 @@
         "SEA": {
           "current": {
             "season": 2026,
-            "wins": 8,
+            "wins": 9,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 13,
-            "winPct": 0.615,
-            "pointsFor": 314,
-            "pointsAgainst": 215,
-            "pointDifferential": 99
+            "gamesPlayed": 14,
+            "winPct": 0.643,
+            "pointsFor": 339,
+            "pointsAgainst": 232,
+            "pointDifferential": 107
           },
           "previous": {
             "season": 2025,
@@ -90505,6 +90485,25 @@
       },
       "recentForm": {
         "SEA": [
+          {
+            "id": "2026_15_SEA_PHI",
+            "date": "2026-12-19",
+            "season": 2026,
+            "week": 15,
+            "gameType": "REG",
+            "teamAbbreviation": "SEA",
+            "opponentAbbreviation": "PHI",
+            "homeAway": "Away",
+            "teamScore": 25,
+            "opponentScore": 17,
+            "result": "W",
+            "passingYards": 221.0,
+            "rushingYards": 128.0,
+            "totalYards": 349.0,
+            "totalEpa": 9.58,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_14_NYG_SEA",
             "date": "2026-12-13",
@@ -90580,25 +90579,6 @@
             "totalEpa": 5.98,
             "turnovers": 2.0,
             "defensiveSacks": 6.0
-          },
-          {
-            "id": "2026_09_ARI_SEA",
-            "date": "2026-11-08",
-            "season": 2026,
-            "week": 9,
-            "gameType": "REG",
-            "teamAbbreviation": "SEA",
-            "opponentAbbreviation": "ARI",
-            "homeAway": "Home",
-            "teamScore": 17,
-            "opponentScore": 3,
-            "result": "W",
-            "passingYards": 175.0,
-            "rushingYards": 120.0,
-            "totalYards": 295.0,
-            "totalEpa": 4.54,
-            "turnovers": 0,
-            "defensiveSacks": 3.0
           }
         ],
         "LA": [
