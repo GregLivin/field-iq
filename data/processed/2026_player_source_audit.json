@@ -16,8 +16,8 @@
     },
     "players": {
       "path": "data/raw/players.parquet",
-      "rows": 26513,
-      "seasonRows": 26513
+      "rows": 26514,
+      "seasonRows": 26514
     }
   },
   "officialReferenceFiles": [],
