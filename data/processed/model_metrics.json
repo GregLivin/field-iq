@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:44:14.486144+00:00",
+  "generatedAt": "2026-12-31T17:57:33.445373+00:00",
   "trainingGames": 1960,
   "validationGames": 240,
   "validationMethod": "season-2026",
@@ -38,18 +38,18 @@
   "models": {
     "logistic": {
       "accuracy": 0.6458,
-      "logLoss": 0.6181,
-      "brierScore": 0.2162
+      "logLoss": 0.6182,
+      "brierScore": 0.2163
     },
     "random_forest": {
-      "accuracy": 0.6208,
-      "logLoss": 0.64,
-      "brierScore": 0.2253
+      "accuracy": 0.625,
+      "logLoss": 0.6398,
+      "brierScore": 0.2252
     },
     "gradient_boosting": {
-      "accuracy": 0.5875,
-      "logLoss": 0.6755,
-      "brierScore": 0.2404
+      "accuracy": 0.5958,
+      "logLoss": 0.6754,
+      "brierScore": 0.2403
     }
   },
   "manualData": {
@@ -61,48 +61,48 @@
   "scoreModels": {
     "homeScore": {
       "random_forest": {
-        "mae": 7.421,
-        "rmse": 9.129
+        "mae": 7.418,
+        "rmse": 9.127
       },
       "gradient_boosting": {
-        "mae": 7.615,
-        "rmse": 9.516
+        "mae": 7.608,
+        "rmse": 9.508
       }
     },
     "awayScore": {
       "random_forest": {
-        "mae": 8.144,
-        "rmse": 9.955
+        "mae": 8.142,
+        "rmse": 9.954
       },
       "gradient_boosting": {
-        "mae": 8.238,
-        "rmse": 10.107
+        "mae": 8.228,
+        "rmse": 10.098
       }
     },
     "homeMargin": {
       "random_forest": {
         "mae": 9.717,
-        "rmse": 12.474
+        "rmse": 12.475
       },
       "gradient_boosting": {
-        "mae": 10.008,
-        "rmse": 12.769
+        "mae": 10.0,
+        "rmse": 12.753
       }
     },
     "gameTotal": {
       "random_forest": {
-        "mae": 11.718,
-        "rmse": 14.587
+        "mae": 11.719,
+        "rmse": 14.588
       },
       "gradient_boosting": {
-        "mae": 11.849,
+        "mae": 11.844,
         "rmse": 14.915
       }
     }
   },
   "marketCalibration": {
-    "marginResidualSd": 12.538,
-    "totalResidualSd": 14.681,
+    "marginResidualSd": 12.532,
+    "totalResidualSd": 14.682,
     "method": "validation residual normal approximation"
   }
 }
