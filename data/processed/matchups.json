@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "asOf": "2026-12-31T17:57:33.445373+00:00",
+  "asOf": "2027-01-01T18:17:54.252434+00:00",
   "provider": "nflverse",
   "games": {
     "2026_01_NE_SEA": {
@@ -1050,13 +1050,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -1097,6 +1097,25 @@
       },
       "recentForm": {
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -1172,25 +1191,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ],
         "IND": [
@@ -3077,14 +3077,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -3199,6 +3199,25 @@
         ],
         "CIN": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
             "season": 2026,
@@ -3272,25 +3291,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ]
@@ -6119,14 +6119,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -6167,6 +6167,25 @@
       },
       "recentForm": {
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -6241,25 +6260,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ],
@@ -7448,13 +7448,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -7569,6 +7569,25 @@
         ],
         "BAL": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
             "season": 2026,
@@ -7643,25 +7662,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -11455,14 +11455,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -11503,6 +11503,25 @@
       },
       "recentForm": {
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -11577,25 +11596,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ],
@@ -14788,13 +14788,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -14835,6 +14835,25 @@
       },
       "recentForm": {
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -14910,25 +14929,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ],
         "DAL": [
@@ -17793,14 +17793,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -17915,6 +17915,25 @@
         ],
         "CIN": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
             "season": 2026,
@@ -17988,25 +18007,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ]
@@ -19158,13 +19158,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -19279,6 +19279,25 @@
         ],
         "BAL": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
             "season": 2026,
@@ -19353,25 +19372,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -22453,14 +22453,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -22501,6 +22501,25 @@
       },
       "recentForm": {
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -22575,25 +22594,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ],
@@ -25942,13 +25942,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -25989,6 +25989,25 @@
       },
       "recentForm": {
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -26064,25 +26083,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ],
         "ATL": [
@@ -27270,13 +27270,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -27317,6 +27317,25 @@
       },
       "recentForm": {
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -27392,25 +27411,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ],
         "CLE": [
@@ -32001,14 +32001,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -32026,13 +32026,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -32049,6 +32049,25 @@
       },
       "recentForm": {
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -32124,28 +32143,28 @@
             "totalEpa": -11.08,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ],
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -32221,29 +32240,22 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ]
       },
       "headToHead": [
+        {
+          "id": "2026_17_BAL_CIN",
+          "date": "2026-12-31",
+          "season": 2026,
+          "week": 17,
+          "gameType": "REG",
+          "awayAbbreviation": "BAL",
+          "awayScore": 30,
+          "homeAbbreviation": "CIN",
+          "homeScore": 37,
+          "winnerAbbreviation": "CIN"
+        },
         {
           "id": "2026_07_CIN_BAL",
           "date": "2026-10-25",
@@ -32290,18 +32302,6 @@
           "awayScore": 34,
           "homeAbbreviation": "BAL",
           "homeScore": 35,
-          "winnerAbbreviation": "BAL"
-        },
-        {
-          "id": "2024_05_BAL_CIN",
-          "date": "2024-10-06",
-          "season": 2024,
-          "week": 5,
-          "gameType": "REG",
-          "awayAbbreviation": "BAL",
-          "awayScore": 41,
-          "homeAbbreviation": "CIN",
-          "homeScore": 38,
           "winnerAbbreviation": "BAL"
         }
       ],
@@ -37108,13 +37108,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -37155,6 +37155,25 @@
       },
       "recentForm": {
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -37230,25 +37249,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ],
         "BUF": [
@@ -38857,14 +38857,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -38979,6 +38979,25 @@
         ],
         "CIN": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
             "season": 2026,
@@ -39052,25 +39071,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ]
@@ -40898,13 +40898,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -41019,6 +41019,25 @@
         ],
         "BAL": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
             "season": 2026,
@@ -41093,25 +41112,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -41211,14 +41211,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -41259,6 +41259,25 @@
       },
       "recentForm": {
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -41333,25 +41352,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ],
@@ -49915,14 +49915,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -50037,6 +50037,25 @@
         ],
         "CIN": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
             "season": 2026,
@@ -50110,25 +50129,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ]
@@ -50266,13 +50266,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -50387,6 +50387,25 @@
         ],
         "BAL": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
             "season": 2026,
@@ -50461,25 +50480,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -51244,13 +51244,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -51291,6 +51291,25 @@
       },
       "recentForm": {
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -51366,25 +51385,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ],
         "CAR": [
@@ -54587,14 +54587,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -54635,6 +54635,25 @@
       },
       "recentForm": {
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -54709,25 +54728,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ],
@@ -57002,13 +57002,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -57049,6 +57049,25 @@
       },
       "recentForm": {
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -57124,25 +57143,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ],
         "HOU": [
@@ -57375,14 +57375,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -57497,6 +57497,25 @@
         ],
         "CIN": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
             "season": 2026,
@@ -57570,25 +57589,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ]
@@ -60743,14 +60743,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -60791,6 +60791,25 @@
       },
       "recentForm": {
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -60865,25 +60884,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ],
@@ -67045,14 +67045,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -67167,6 +67167,25 @@
         ],
         "CIN": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
             "season": 2026,
@@ -67240,25 +67259,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ]
@@ -67746,13 +67746,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -67867,6 +67867,25 @@
         ],
         "BAL": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
             "season": 2026,
@@ -67941,25 +67960,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -71380,13 +71380,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -71427,6 +71427,25 @@
       },
       "recentForm": {
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -71502,25 +71521,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ],
         "PIT": [
@@ -71729,14 +71729,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -71777,6 +71777,25 @@
       },
       "recentForm": {
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -71851,25 +71870,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ],
@@ -76823,14 +76823,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -76871,6 +76871,25 @@
       },
       "recentForm": {
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -76945,25 +76964,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ],
@@ -78164,13 +78164,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -78285,6 +78285,25 @@
         ],
         "BAL": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
             "season": 2026,
@@ -78359,25 +78378,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ]
       },
@@ -80808,17 +80808,17 @@
         "gameType": "REG",
         "awayTeam": "Baltimore Ravens",
         "awayAbbreviation": "BAL",
-        "awayScore": null,
+        "awayScore": 30,
         "homeTeam": "Cincinnati Bengals",
         "homeAbbreviation": "CIN",
-        "homeScore": null,
-        "winner": null,
-        "winnerAbbreviation": null,
+        "homeScore": 37,
+        "winner": "Cincinnati Bengals",
+        "winnerAbbreviation": "CIN",
         "time": "20:15",
-        "status": "upcoming",
+        "status": "final",
         "stadium": "Paycor Stadium",
         "roof": "outdoors",
-        "surface": "fieldturf",
+        "surface": null,
         "lastMeeting": {
           "id": "2026_07_CIN_BAL",
           "date": "2026-10-25",
@@ -80844,13 +80844,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -80867,14 +80867,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -80891,6 +80891,25 @@
       },
       "recentForm": {
         "BAL": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
           {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
@@ -80966,28 +80985,28 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ],
         "CIN": [
+          {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
           {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
@@ -81063,29 +81082,22 @@
             "totalEpa": -11.08,
             "turnovers": 2.0,
             "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
-            "defensiveSacks": 2.0
           }
         ]
       },
       "headToHead": [
+        {
+          "id": "2026_17_BAL_CIN",
+          "date": "2026-12-31",
+          "season": 2026,
+          "week": 17,
+          "gameType": "REG",
+          "awayAbbreviation": "BAL",
+          "awayScore": 30,
+          "homeAbbreviation": "CIN",
+          "homeScore": 37,
+          "winnerAbbreviation": "CIN"
+        },
         {
           "id": "2026_07_CIN_BAL",
           "date": "2026-10-25",
@@ -81133,43 +81145,9 @@
           "homeAbbreviation": "BAL",
           "homeScore": 35,
           "winnerAbbreviation": "BAL"
-        },
-        {
-          "id": "2024_05_BAL_CIN",
-          "date": "2024-10-06",
-          "season": 2024,
-          "week": 5,
-          "gameType": "REG",
-          "awayAbbreviation": "BAL",
-          "awayScore": 41,
-          "homeAbbreviation": "CIN",
-          "homeScore": 38,
-          "winnerAbbreviation": "BAL"
         }
       ],
-      "prediction": {
-        "id": "2026_17_BAL_CIN",
-        "awayTeam": "Baltimore Ravens",
-        "awayAbbreviation": "BAL",
-        "homeTeam": "Cincinnati Bengals",
-        "homeAbbreviation": "CIN",
-        "kickoff": "2026-12-31 20:15",
-        "predictedWinner": "Cincinnati Bengals",
-        "homeWinProbability": 68,
-        "awayWinProbability": 32,
-        "classifierHomeProbability": 76,
-        "scoreModelHomeProbability": 54,
-        "projectedHomeScore": 20.9,
-        "projectedAwayScore": 20.8,
-        "projectedMargin": 1.2,
-        "projectedTotal": 44.6,
-        "confidence": "High",
-        "factors": [
-          "Turnover trend",
-          "Success rate",
-          "Quarterback efficiency"
-        ]
-      }
+      "prediction": null
     },
     "2026_17_WAS_JAX": {
       "game": {
@@ -81479,14 +81457,14 @@
         "homeAbbreviation": "JAX",
         "kickoff": "2027-01-02 16:30",
         "predictedWinner": "Jacksonville Jaguars",
-        "homeWinProbability": 68,
-        "awayWinProbability": 32,
+        "homeWinProbability": 69,
+        "awayWinProbability": 31,
         "classifierHomeProbability": 74,
         "scoreModelHomeProbability": 59,
-        "projectedHomeScore": 25.4,
-        "projectedAwayScore": 23.0,
+        "projectedHomeScore": 25.3,
+        "projectedAwayScore": 22.1,
         "projectedMargin": 2.7,
-        "projectedTotal": 47.6,
+        "projectedTotal": 46.1,
         "confidence": "High",
         "factors": [
           "Elo team strength",
@@ -81851,9 +81829,9 @@
         "homeAbbreviation": "LAC",
         "kickoff": "2027-01-02 20:00",
         "predictedWinner": "Kansas City Chiefs",
-        "homeWinProbability": 25,
-        "awayWinProbability": 75,
-        "classifierHomeProbability": 16,
+        "homeWinProbability": 26,
+        "awayWinProbability": 74,
+        "classifierHomeProbability": 17,
         "scoreModelHomeProbability": 43,
         "projectedHomeScore": 21.1,
         "projectedAwayScore": 24.9,
@@ -82227,7 +82205,7 @@
         "awayWinProbability": 83,
         "classifierHomeProbability": 11,
         "scoreModelHomeProbability": 29,
-        "projectedHomeScore": 20.0,
+        "projectedHomeScore": 19.9,
         "projectedAwayScore": 27.5,
         "projectedMargin": -6.8,
         "projectedTotal": 48.1,
@@ -82561,12 +82539,12 @@
         "predictedWinner": "Cleveland Browns",
         "homeWinProbability": 67,
         "awayWinProbability": 33,
-        "classifierHomeProbability": 68,
+        "classifierHomeProbability": 67,
         "scoreModelHomeProbability": 65,
         "projectedHomeScore": 22.9,
         "projectedAwayScore": 16.4,
-        "projectedMargin": 4.9,
-        "projectedTotal": 40.9,
+        "projectedMargin": 4.8,
+        "projectedTotal": 40.7,
         "confidence": "Medium",
         "factors": [
           "Recent scoring margin",
@@ -82934,11 +82912,11 @@
         "homeWinProbability": 34,
         "awayWinProbability": 66,
         "classifierHomeProbability": 30,
-        "scoreModelHomeProbability": 41,
-        "projectedHomeScore": 19.8,
-        "projectedAwayScore": 22.9,
-        "projectedMargin": -2.7,
-        "projectedTotal": 42.6,
+        "scoreModelHomeProbability": 42,
+        "projectedHomeScore": 19.7,
+        "projectedAwayScore": 22.7,
+        "projectedMargin": -2.5,
+        "projectedTotal": 41.6,
         "confidence": "Medium",
         "factors": [
           "Elo team strength",
@@ -83267,14 +83245,14 @@
         "homeAbbreviation": "NYJ",
         "kickoff": "2027-01-03 13:00",
         "predictedWinner": "New York Jets",
-        "homeWinProbability": 53,
-        "awayWinProbability": 47,
+        "homeWinProbability": 52,
+        "awayWinProbability": 48,
         "classifierHomeProbability": 52,
-        "scoreModelHomeProbability": 53,
+        "scoreModelHomeProbability": 54,
         "projectedHomeScore": 23.2,
-        "projectedAwayScore": 21.8,
+        "projectedAwayScore": 22.4,
         "projectedMargin": 1.1,
-        "projectedTotal": 43.7,
+        "projectedTotal": 43.3,
         "confidence": "Low",
         "factors": [
           "Elo team strength",
@@ -84366,7 +84344,7 @@
         "projectedHomeScore": 20.2,
         "projectedAwayScore": 20.2,
         "projectedMargin": 0.4,
-        "projectedTotal": 42.2,
+        "projectedTotal": 41.1,
         "confidence": "Low",
         "factors": [
           "Elo team strength",
@@ -85050,7 +85028,7 @@
         "projectedHomeScore": 19.0,
         "projectedAwayScore": 23.2,
         "projectedMargin": -3.4,
-        "projectedTotal": 45.3,
+        "projectedTotal": 45.5,
         "confidence": "Medium",
         "factors": [
           "Turnover trend",
@@ -85415,14 +85393,14 @@
         "homeAbbreviation": "CHI",
         "kickoff": "2027-01-03 16:25",
         "predictedWinner": "Detroit Lions",
-        "homeWinProbability": 36,
-        "awayWinProbability": 64,
+        "homeWinProbability": 35,
+        "awayWinProbability": 65,
         "classifierHomeProbability": 34,
         "scoreModelHomeProbability": 39,
         "projectedHomeScore": 22.4,
-        "projectedAwayScore": 23.3,
-        "projectedMargin": -3.5,
-        "projectedTotal": 44.1,
+        "projectedAwayScore": 23.6,
+        "projectedMargin": -3.6,
+        "projectedTotal": 44.5,
         "confidence": "Medium",
         "factors": [
           "Elo team strength",
@@ -85767,10 +85745,10 @@
         "awayWinProbability": 14,
         "classifierHomeProbability": 92,
         "scoreModelHomeProbability": 76,
-        "projectedHomeScore": 27.0,
-        "projectedAwayScore": 16.6,
+        "projectedHomeScore": 27.6,
+        "projectedAwayScore": 16.7,
         "projectedMargin": 8.9,
-        "projectedTotal": 42.8,
+        "projectedTotal": 43.1,
         "confidence": "High",
         "factors": [
           "Recent scoring margin",
@@ -86104,9 +86082,9 @@
         "classifierHomeProbability": 12,
         "scoreModelHomeProbability": 41,
         "projectedHomeScore": 20.6,
-        "projectedAwayScore": 22.2,
+        "projectedAwayScore": 22.3,
         "projectedMargin": -2.9,
-        "projectedTotal": 46.6,
+        "projectedTotal": 46.7,
         "confidence": "High",
         "factors": [
           "Elo team strength",
@@ -86439,10 +86417,10 @@
         "awayWinProbability": 29,
         "classifierHomeProbability": 72,
         "scoreModelHomeProbability": 71,
-        "projectedHomeScore": 24.0,
+        "projectedHomeScore": 23.8,
         "projectedAwayScore": 16.0,
         "projectedMargin": 6.8,
-        "projectedTotal": 40.9,
+        "projectedTotal": 41.0,
         "confidence": "High",
         "factors": [
           "Quarterback efficiency",
@@ -87219,14 +87197,14 @@
         "CIN": {
           "current": {
             "season": 2026,
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
             "ties": 0,
-            "gamesPlayed": 15,
-            "winPct": 0.667,
-            "pointsFor": 418,
-            "pointsAgainst": 339,
-            "pointDifferential": 79
+            "gamesPlayed": 16,
+            "winPct": 0.688,
+            "pointsFor": 455,
+            "pointsAgainst": 369,
+            "pointDifferential": 86
           },
           "previous": {
             "season": 2025,
@@ -87341,6 +87319,25 @@
         ],
         "CIN": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "CIN",
+            "opponentAbbreviation": "BAL",
+            "homeAway": "Home",
+            "teamScore": 37,
+            "opponentScore": 30,
+            "result": "W",
+            "passingYards": 410.0,
+            "rushingYards": 46.0,
+            "totalYards": 456.0,
+            "totalEpa": 11.09,
+            "turnovers": 0,
+            "defensiveSacks": 4.0
+          },
+          {
             "id": "2026_16_CIN_IND",
             "date": "2026-12-26",
             "season": 2026,
@@ -87414,25 +87411,6 @@
             "totalYards": 390.0,
             "totalEpa": -11.08,
             "turnovers": 2.0,
-            "defensiveSacks": 2.0
-          },
-          {
-            "id": "2026_12_NO_CIN",
-            "date": "2026-11-29",
-            "season": 2026,
-            "week": 12,
-            "gameType": "REG",
-            "teamAbbreviation": "CIN",
-            "opponentAbbreviation": "NO",
-            "homeAway": "Home",
-            "teamScore": 19,
-            "opponentScore": 9,
-            "result": "W",
-            "passingYards": 141.0,
-            "rushingYards": 126.0,
-            "totalYards": 267.0,
-            "totalEpa": 0.09,
-            "turnovers": 0,
             "defensiveSacks": 2.0
           }
         ]
@@ -90370,13 +90348,13 @@
           "current": {
             "season": 2026,
             "wins": 5,
-            "losses": 9,
+            "losses": 10,
             "ties": 1,
-            "gamesPlayed": 15,
-            "winPct": 0.367,
-            "pointsFor": 333,
-            "pointsAgainst": 386,
-            "pointDifferential": -53
+            "gamesPlayed": 16,
+            "winPct": 0.344,
+            "pointsFor": 363,
+            "pointsAgainst": 423,
+            "pointDifferential": -60
           },
           "previous": {
             "season": 2025,
@@ -90491,6 +90469,25 @@
         ],
         "BAL": [
           {
+            "id": "2026_17_BAL_CIN",
+            "date": "2026-12-31",
+            "season": 2026,
+            "week": 17,
+            "gameType": "REG",
+            "teamAbbreviation": "BAL",
+            "opponentAbbreviation": "CIN",
+            "homeAway": "Away",
+            "teamScore": 30,
+            "opponentScore": 37,
+            "result": "L",
+            "passingYards": 328.0,
+            "rushingYards": 185.0,
+            "totalYards": 513.0,
+            "totalEpa": 10.33,
+            "turnovers": 1.0,
+            "defensiveSacks": 2.0
+          },
+          {
             "id": "2026_16_CLE_BAL",
             "date": "2026-12-27",
             "season": 2026,
@@ -90565,25 +90562,6 @@
             "totalEpa": 2.61,
             "turnovers": 0,
             "defensiveSacks": 8.0
-          },
-          {
-            "id": "2026_11_BAL_CAR",
-            "date": "2026-11-22",
-            "season": 2026,
-            "week": 11,
-            "gameType": "REG",
-            "teamAbbreviation": "BAL",
-            "opponentAbbreviation": "CAR",
-            "homeAway": "Away",
-            "teamScore": 33,
-            "opponentScore": 35,
-            "result": "L",
-            "passingYards": 276.0,
-            "rushingYards": 157.0,
-            "totalYards": 433.0,
-            "totalEpa": 6.42,
-            "turnovers": 4.0,
-            "defensiveSacks": 3.0
           }
         ]
       },
